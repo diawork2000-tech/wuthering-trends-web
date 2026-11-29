@@ -3,31 +3,17 @@
   "items": [
     {
       "id": "card-0",
-      "title": "フローヴァの性能評価とおすすめパーティ編成・装備まとめ",
-      "sourceType": "鳴潮 最強攻略＆ティア掲示板 (GameWith等トレンド)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHRmV1MVQxd1JrajYxeGI1WThIby1zNEdxa2dZZzlWY1BBM0dzWHpibGJHSmdSQXhwMm5GUldDRl9FYlU1RGRyWjZjdExad2lMclhr?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n本素材はGameWithによるフローヴァの性能評価と育成ガイドです。主な要点として、フローヴァのキャラクター評価、相性の良いおすすめパーティ編成、適合する音骸の選択肢、推奨武器の選定基準が提示されています。素材内に具体的なステータス数値や装備の固有名詞は明記されていないため、フローヴァを軸にした部隊編成と育成ビルドの概要を分かりやすく整理して解説する構成とします。",
-      "reason": "フローヴァの入手や育成を検討しているプレイヤー層から、性能評価や相性の良い編成・装備などのビルド指針に対する需要が高まっているため。",
-      "score": 68,
+      "title": "公式チャージセンターの利用場所と購入手順の解説",
+      "sourceType": "鳴潮 アップデート＆公式発表ヘッドライン (4Gamer＆フ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10WncwZ3lwOUpyV0JLT25WdmJET21sVHBkQl9LU081czZHRWFGMHkzbFBpa0p0WEp2a1VReWlkbkxlOERNNUw2ampoc3QyWm1IcGp3?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n鳴潮の外部課金システム「チャージセンター」の利用手順に関するガイド。アプリ内課金以外の選択肢として用意されているチャージセンターへのアクセス場所、および課金アイテムの購入方法の手順について解説している。",
+      "reason": "課金手段の多様化やプラットフォームごとの決済手段を確認したいプレイヤーにとって実用的な情報であり、公式チャージセンターのアクセス方法や利用手順は継続的な需要があるため。",
+      "score": 78,
       "viewCount": 0,
       "viewsPerHour": 0.0,
       "mentionCount": 1,
       "date": "2026-11-29",
-      "createdTime": "2026-11-29T06:48:30.012371+00:00"
-    },
-    {
-      "id": "card-1",
-      "title": "ダーニャの性能評価とおすすめパーティ編成・装備まとめ",
-      "sourceType": "鳴潮 最強攻略＆ティア掲示板 (GameWith等トレンド)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4cXBwb01YUjl5ZkYwMmhPX1hPZlZPSTNCR3BMOWQzU3ByNnNpbEVtTWNocGdRM2R1TWdoYkVVQlNyMkFkS3lrZWFRaG56RUlFVlZv?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n本素材はGameWithによるダーニャの総合評価と運用ガイドです。ダーニャの使い道や性能評価を中心に、シナジーのあるおすすめパーティ編成、推奨される音骸セット、相性の良い武器の選び方を解説する構成となっています。素材内に特定の数値や装備詳細名の記載はないため、実戦運用の全体像と育成優先度を整理して伝える内容とします。",
-      "reason": "ダーニャの効率的な運用方法やビルド方針を知りたいユーザーに対し、編成と装備の基礎ポイントを短時間で確認できる動画が求められているため。",
-      "score": 68,
-      "viewCount": 0,
-      "viewsPerHour": 0.0,
-      "mentionCount": 1,
-      "date": "2026-11-29",
-      "createdTime": "2026-11-29T06:48:30.012396+00:00"
+      "createdTime": "2026-11-29T10:05:13.955011+00:00"
     }
   ]
 }
