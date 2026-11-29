@@ -3,17 +3,59 @@
   "items": [
     {
       "id": "card-0",
-      "title": "鳴潮 11月29日付 - 徳島新聞デジタル",
-      "sourceType": "Yahoo!ニュース・リアルタイム トレンド検索 (鳴潮炎上",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tZW4tckQxY3lzWm9taklHNmxjT3FKNEVZUlo1aFNXcDc3SUxseUpaNEFkczRjX0ZOZEJHR1ltSHQxNWVBQnV5VFFJUHRVaEpjNjNFbmZB?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n鳴潮 11月29日付&nbsp;&nbsp;徳島新聞デジタル",
-      "reason": "約11時間前に出たばかりの新しい情報",
-      "score": 64,
+      "title": "【鳴潮】コード一覧｜入力方法 - GameWith",
+      "sourceType": "鳴潮 アップデート＆公式発表ヘッドライン (4Gamer＆フ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Kb2E2WWV2eGk0WGQtNllRc2xyTGg5ZFZtSm1DNzQwa2ZzTWt6QXlDWUdWdlJWdVBWSXB5LUxlN19jRmFuU1c5b2VNNmdXT0xOTVJB?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n【鳴潮】コード一覧｜入力方法&nbsp;&nbsp;GameWith",
+      "reason": "競合が扱っている注目ワード「game」を含む",
+      "score": 78,
       "viewCount": 0,
       "viewsPerHour": 0.0,
       "mentionCount": 1,
       "date": "2026-11-29",
-      "createdTime": "2026-11-29T16:32:56.431559+00:00"
+      "createdTime": "2026-11-29T19:47:07.182116+00:00"
+    },
+    {
+      "id": "card-1",
+      "title": "【鳴潮】リリーの共鳴解放で敵を倒すともらえるアチーブメント【Wuthering Waves】#鳴潮",
+      "sourceType": "YouTube 鳴潮総合 ＆ 急上昇トレンド動画 (Webハ",
+      "sourceUrl": "https://www.youtube.com/shorts/SWBIcKzIT1s",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nチャンネル登録と高評価お願いします\nアニメのやつ？\n#新キャラ#鳴潮 #wutheringwaves #エイメス#wuwa#ダーニャ#シグリカ#緋雪#景燃#カルテジア#心",
+      "reason": "約0時間前に出たばかりの新しい情報 ／ 競合が扱っている注目ワード「解放」を含む",
+      "score": 77,
+      "viewCount": 0,
+      "viewsPerHour": 0.0,
+      "mentionCount": 1,
+      "date": "2026-11-29",
+      "createdTime": "2026-11-29T19:47:07.182147+00:00"
+    },
+    {
+      "id": "card-2",
+      "title": "【鳴潮】二人だけ靴を履いていないキャラがいる件【Wuthering Waves】#鳴潮",
+      "sourceType": "YouTube 鳴潮総合 ＆ 急上昇トレンド動画 (Webハ",
+      "sourceUrl": "https://www.youtube.com/shorts/X5DYKn8VL04",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nチャンネル登録と高評価お願いします\nすごい\n#新キャラ#鳴潮 #wutheringwaves #エイメス#wuwa#ダーニャ#シグリカ#緋雪#景燃#カルテジア#心",
+      "reason": "約0時間前に出たばかりの新しい情報 ／ 競合が扱っている注目ワード「WuWa」を含む",
+      "score": 77,
+      "viewCount": 0,
+      "viewsPerHour": 0.0,
+      "mentionCount": 1,
+      "date": "2026-11-29",
+      "createdTime": "2026-11-29T19:47:07.182163+00:00"
+    },
+    {
+      "id": "card-3",
+      "title": "【競合バズ実績】【鳴潮】賛否ある実装キャラ #wutheringwaves #ゆっくり実況 #めいちょう #鳴潮",
+      "sourceType": "YouTube競合 (別枠全件枠)",
+      "sourceUrl": "https://www.youtube.com/watch?v=nYb3Z15o1AM",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n【動画の概要と発信内容詳細】\n【効果音】 ・効果音ラボ様 【BGM】 ・株式会社ウナシ様 ━━━━━━━━━━━━━━━━━━━ #ゆっくり解説 #めいちょう #鳴潮 #wutheringwaves\n\n（📊 バズ実績: 鳴潮スタジオ にて現在 1,573 再生 / 高評価 36 / 約 893 再生毎時）",
+      "reason": "競合チャンネルで約 893 再生/時 のペースで伸びている実績データに基づく抽出",
+      "score": 80,
+      "viewCount": 1573,
+      "viewsPerHour": 892.6,
+      "mentionCount": 1,
+      "date": "2026-11-29",
+      "createdTime": "2026-11-29T19:47:07.182178+00:00"
     }
   ]
 }
