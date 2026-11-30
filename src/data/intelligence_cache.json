@@ -3,17 +3,45 @@
   "items": [
     {
       "id": "card-0",
-      "title": "鳴潮 11月30日付 - 徳島新聞デジタル",
-      "sourceType": "Yahoo!ニュース・リアルタイム トレンド検索 (鳴潮炎上",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FN21fU0FxSXYxS0hsZExibk9UMU01aGJPYzNBblFfczlhUFBJWHByb2tkVFktUFVOSEhBeGEwelFrZUNzY2hUQU81YVgteVJKd3BpT3dn?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n鳴潮 11月30日付&nbsp;&nbsp;徳島新聞デジタル",
-      "reason": "約7時間前に出たばかりの新しい情報",
-      "score": 64,
+      "title": "【鳴潮】レイトレーシング機能で水面に映る姿が最高すぎる件【Wuthering Waves】#鳴潮",
+      "sourceType": "YouTube 鳴潮総合 ＆ 急上昇トレンド動画 (Webハ",
+      "sourceUrl": "https://www.youtube.com/shorts/9Rd67Eu3PBQ",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nチャンネル登録と高評価お願いします\nうお\n#新キャラ#鳴潮 #wutheringwaves #エイメス#wuwa#ダーニャ#シグリカ#緋雪#景燃#カルテジア#心",
+      "reason": "まもなく実装・開催の「緋雪」に関連 ／ 約0時間前に出たばかりの新しい情報 ／ 競合が扱っている注目ワード「最高」を含む",
+      "score": 89,
       "viewCount": 0,
       "viewsPerHour": 0.0,
       "mentionCount": 1,
       "date": "2026-11-30",
-      "createdTime": "2026-11-30T12:01:45.885546+00:00"
+      "createdTime": "2026-11-30T18:51:43.727980+00:00"
+    },
+    {
+      "id": "card-1",
+      "title": "『鳴潮』と「ピザハット」がコラボ！ リンネー、千咲、鎖暝、心のクリアファイル&ポストカードがもらえるキャンペーンなどが12月1日から開催 - eeo",
+      "sourceType": "鳴潮 アップデート＆公式発表ヘッドライン (4Gamer＆フ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRUkF0TDlCWmdIR0JTdk5hTlk3Y2NmYlJLaENpX2pBek1HX3NMVlB4RVpZVXZXLW5WX3VvU09MUVVoQ0hURTNlSGRYc1ZnRXlyankxdQ?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n『鳴潮』と「ピザハット」がコラボ！ リンネー、千咲、鎖暝、心のクリアファイル&ポストカードがもらえるキャンペーンなどが12月1日から開催&nbsp;&nbsp;eeo",
+      "reason": "約0時間前に出たばかりの新しい情報 ／ 競合が扱っている注目ワード「鎖暝」を含む",
+      "score": 86,
+      "viewCount": 0,
+      "viewsPerHour": 0.0,
+      "mentionCount": 1,
+      "date": "2026-11-30",
+      "createdTime": "2026-11-30T18:51:43.728016+00:00"
+    },
+    {
+      "id": "card-2",
+      "title": "【競合バズ実績】いつかコラボして欲しいなぁ※『鳴潮』ゲーム内でのコラボレーションはございません。#鳴潮 #wutheringwaves #魔法使いの夜 #shorts",
+      "sourceType": "YouTube競合 (別枠全件枠)",
+      "sourceUrl": "https://www.youtube.com/watch?v=kVPGkuNFU7M",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n【動画の概要と発信内容詳細】\nいつかコラボして欲しいなぁ※『鳴潮』ゲーム内でのコラボレーションはございません。#鳴潮 #wutheringwaves #魔法使いの夜 #shorts に関するキャラクター性能評価、パーティ組み上げや立ち回り攻略の詳細論証。\n\n（📊 バズ実績: hiragi-e4x にて現在 1,596 再生 / 高評価 70 / 約 36 再生毎時）",
+      "reason": "競合チャンネルで約 36 再生/時 のペースで伸びている実績データに基づく抽出",
+      "score": 58,
+      "viewCount": 1596,
+      "viewsPerHour": 35.7,
+      "mentionCount": 1,
+      "date": "2026-11-30",
+      "createdTime": "2026-11-30T18:51:43.728028+00:00"
     }
   ]
 }
