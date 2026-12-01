@@ -1,86 +1,86 @@
 {
-  "updated_at": "2026-11-30T19:32:21.771299+00:00",
+  "updated_at": "2026-12-01T18:02:31.306217+00:00",
   "events": [
     {
       "character": "リリー",
-      "event": "バナー開始（Ver3.8前半）",
+      "event": "実装 / バナー前半開始",
       "category": "character",
       "start_date": "2025-11-12",
-      "end_date": "2025-12-21",
+      "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver3.8前半ガチャ新登場"
-    },
-    {
-      "character": "ララバイ",
-      "event": "バナー開始（Ver3.8前半）",
-      "category": "weapon",
-      "start_date": "2025-11-12",
-      "end_date": "2025-12-21",
-      "confirmed": true,
-      "notes": "リリーのモチーフ武器"
+      "notes": "Ver3.8前半新キャラクター"
     },
     {
       "character": "シグリカ",
-      "event": "バナー開始（Ver3.8前半復刻）",
+      "event": "バナー前半復刻",
       "category": "character",
       "start_date": "2025-11-12",
-      "end_date": "2025-12-21",
+      "end_date": "2026-12-21",
       "confirmed": true,
       "notes": "Ver3.8前半復刻"
     },
     {
       "character": "仇遠",
-      "event": "バナー開始（Ver3.8前半復刻）",
+      "event": "バナー前半復刻",
       "category": "character",
       "start_date": "2025-11-12",
-      "end_date": "2025-12-21",
+      "end_date": "2026-12-21",
       "confirmed": true,
       "notes": "Ver3.8前半復刻"
     },
     {
+      "character": "ララバイ",
+      "event": "武器バナー前半開始",
+      "category": "weapon",
+      "start_date": "2025-11-12",
+      "end_date": "2026-12-21",
+      "confirmed": true,
+      "notes": "リリーのモチーフ武器"
+    },
+    {
       "character": "秧秧・玄翎",
-      "event": "バナー開始（Ver3.8後半復刻）",
+      "event": "バナー後半復刻",
       "category": "character",
       "start_date": "2025-11-12",
-      "end_date": "2025-12-21",
+      "end_date": "2026-12-21",
       "confirmed": true,
       "notes": "Ver3.8後半復刻"
     },
     {
       "character": "穂穂",
-      "event": "バナー開始（Ver3.8後半復刻）",
+      "event": "バナー後半復刻",
       "category": "character",
       "start_date": "2025-11-12",
-      "end_date": "2025-12-21",
+      "end_date": "2026-12-21",
       "confirmed": true,
       "notes": "Ver3.8後半復刻"
     },
     {
       "character": "緋雪",
-      "event": "バナー開始（Ver3.8後半復刻）",
+      "event": "バナー後半復刻",
       "category": "character",
       "start_date": "2025-11-12",
-      "end_date": "2025-12-21",
+      "end_date": "2026-12-21",
       "confirmed": true,
       "notes": "Ver3.8後半復刻"
     },
     {
       "character": "アンナ",
-      "event": "実装（Ver4.0前半）",
+      "event": "実装 / バナー前半想定",
       "category": "character",
-      "start_date": "2025-12-22",
+      "start_date": "2026-12-22",
       "end_date": null,
       "confirmed": false,
-      "notes": "Ver4.0前半実装想定"
+      "notes": "Ver4.0前半実装予想（公式発表済みキャラ）"
     },
     {
       "character": "ルシェル",
-      "event": "実装（Ver4.0後半）",
+      "event": "実装 / バナー後半想定",
       "category": "character",
       "start_date": "2027-01-15",
       "end_date": null,
       "confirmed": false,
-      "notes": "Ver4.0後半実装想定"
+      "notes": "Ver4.0後半実装予想（公式発表済みキャラ）"
     }
   ]
 }
