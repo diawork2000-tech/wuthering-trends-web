@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:44:38.506419+00:00",
+  "updated_at": "2026-12-03T15:16:47.911146+00:00",
   "events": [
     {
       "character": "リリー",
@@ -8,20 +8,11 @@
       "start_date": "2025-11-12",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver3.8前半、回折・拳銃"
-    },
-    {
-      "character": "ララバイ",
-      "event": "バナー開始",
-      "category": "weapon",
-      "start_date": "2025-11-12",
-      "end_date": "2026-12-21",
-      "confirmed": true,
-      "notes": "リリーのモチーフ星5武器"
+      "notes": "Ver3.8前半新キャラ実装"
     },
     {
       "character": "シグリカ",
-      "event": "復刻バナー開始",
+      "event": "バナー開始（復刻）",
       "category": "character",
       "start_date": "2025-11-12",
       "end_date": "2026-12-21",
@@ -30,7 +21,7 @@
     },
     {
       "character": "仇遠",
-      "event": "復刻バナー開始",
+      "event": "バナー開始（復刻）",
       "category": "character",
       "start_date": "2025-11-12",
       "end_date": "2026-12-21",
@@ -38,31 +29,49 @@
       "notes": "Ver3.8前半復刻"
     },
     {
+      "character": "ララバイ",
+      "event": "武器バナー開始",
+      "category": "weapon",
+      "start_date": "2025-11-12",
+      "end_date": "2026-12-21",
+      "confirmed": true,
+      "notes": "リリーモチーフ武器"
+    },
+    {
       "character": "秧秧・玄翎",
-      "event": "復刻バナー開始",
+      "event": "バナー開始（復刻）",
       "category": "character",
       "start_date": null,
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver3.8後半復刻（終了日は12月21日12:59）"
+      "notes": "Ver3.8後半復刻"
     },
     {
       "character": "穂穂",
-      "event": "復刻バナー開始",
+      "event": "バナー開始（復刻）",
       "category": "character",
       "start_date": null,
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver3.8後半復刻（終了日は12月21日12:59）"
+      "notes": "Ver3.8後半復刻"
     },
     {
       "character": "緋雪",
-      "event": "復刻バナー開始",
+      "event": "バナー開始（復刻）",
       "category": "character",
       "start_date": null,
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver3.8後半復刻（終了日は12月21日12:59）"
+      "notes": "Ver3.8後半復刻"
+    },
+    {
+      "character": "ツバキ / ロココ / フィービー / ブラント",
+      "event": "追憶ガチャ開催",
+      "category": "character",
+      "start_date": null,
+      "end_date": "2026-12-21",
+      "confirmed": true,
+      "notes": "Ver3.8期間中の復刻セレクション"
     },
     {
       "character": "アンナ",
@@ -71,7 +80,7 @@
       "start_date": "2026-12-22",
       "end_date": null,
       "confirmed": false,
-      "notes": "Ver4.0前半実装予想（焦熱・増幅器）"
+      "notes": "Ver4.0前半実装予想（公式発表済み）"
     },
     {
       "character": "ルシェル",
@@ -80,7 +89,7 @@
       "start_date": "2027-01-15",
       "end_date": null,
       "confirmed": false,
-      "notes": "Ver4.0後半実装予想（回折・拳銃）"
+      "notes": "Ver4.0後半実装予想（公式発表済み）"
     }
   ]
 }
