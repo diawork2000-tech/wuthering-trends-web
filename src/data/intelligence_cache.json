@@ -3,17 +3,31 @@
   "items": [
     {
       "id": "card-0",
-      "title": "鳴潮 5日付 - 徳島新聞デジタル",
-      "sourceType": "Yahoo!ニュース・リアルタイム トレンド検索 (鳴潮炎上",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03ZTZ5TzF5SDZsa1gtZWxCV09HbnJ5TmFOTUhubkVtQjhyZ1F2OUdDYzBvUWFFeXZjbndnTVQ3cURsU2tzeDRmNG91bk55OVVzLTRRWm5n?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n鳴潮 5日付&nbsp;&nbsp;徳島新聞デジタル",
-      "reason": "約3時間前に出たばかりの新しい情報",
-      "score": 68,
+      "title": "GameWithによる『鳴潮』最強キャラランキングの最新動向",
+      "sourceType": "鳴潮 最強攻略＆ティア掲示板 (GameWith等トレンド)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTeWZFblNyVW1UMGZlWTF0elBQV2RzZzVzLXI2TXJ3ODdQVGwwVERhcEZYWE0xMEFxVERiQkFxZjdiZ3ppYTVXNUxuZ3VKelRjWlFv?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nGameWithにて『鳴潮』の最強キャラクターランキングが取り上げられている。素材内に個別のキャラクター名や順位の詳細な記述はないものの、ゲーム内におけるキャラクターの強さやティア付けの最新動向が示されている。",
+      "reason": "キャラクターのティアや最強ランキングはプレイヤーからの検索需要が常に高く、攻略や育成方針を決める指標として強い関心を集めやすいため。",
+      "score": 72,
       "viewCount": 0,
       "viewsPerHour": 0.0,
       "mentionCount": 1,
       "date": "2026-12-05",
-      "createdTime": "2026-12-05T08:31:37.629968+00:00"
+      "createdTime": "2026-12-05T11:46:29.942738+00:00"
+    },
+    {
+      "id": "card-1",
+      "title": "ネオユニオンのストーリー考察と共鳴者の根幹に迫る性能・立ち回り論証",
+      "sourceType": "YouTube競合 (別枠全件枠)",
+      "sourceUrl": "https://www.youtube.com/watch?v=jR04schOgCs",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nネオユニオンのストーリーが共鳴者の根幹に触れるのかというシナリオ面での深掘りを行いつつ、関連するキャラクターの性能評価、効果的なパーティ組み上げ、実践的な立ち回り攻略について詳細な論証を展開している。",
+      "reason": "ストーリーの謎や設定に対する考察要素に加え、実戦的な性能・立ち回り解説を組み合わせたショート動画構成となっており、約88再生/時（現在1,568再生・高評価34）という高い視聴維持・関心を集めているため。",
+      "score": 68,
+      "viewCount": 1568,
+      "viewsPerHour": 88.3,
+      "mentionCount": 1,
+      "date": "2026-12-05",
+      "createdTime": "2026-12-05T11:46:29.942765+00:00"
     }
   ]
 }
