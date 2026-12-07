@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-07 09:01:53",
+    "status": "Success",
+    "total_harvested": 119,
+    "final_selected": 0,
+    "breakdown": {},
+    "gemini_topic_status": "not_configured",
+    "gemini_competitor_status": "not_configured"
+  },
+  {
     "timestamp": "2026-12-07 06:01:46",
     "status": "Success",
     "total_harvested": 119,
@@ -583,14 +592,5 @@
     },
     "gemini_topic_status": "failed",
     "gemini_competitor_status": "failed"
-  },
-  {
-    "timestamp": "2026-11-30 15:31:29",
-    "status": "Success",
-    "total_harvested": 118,
-    "final_selected": 0,
-    "breakdown": {},
-    "gemini_topic_status": "not_configured",
-    "gemini_competitor_status": "not_configured"
   }
 ]
