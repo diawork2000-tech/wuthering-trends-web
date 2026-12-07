@@ -1,248 +1,230 @@
 {
-  "updated_at": "2026-12-06T11:20:33.280398+00:00",
+  "updated_at": "2026-12-07T09:50:16.218064+00:00",
   "events": [
     {
-      "character": "Ver.3.8「旧夢で朽ちゆく小百合花」",
-      "event": "バージョンアップデート",
-      "category": "version",
+      "character": "リリー",
+      "event": "共鳴者集音（前半ガチャ）開始",
+      "category": "character",
       "start_date": "2026-11-12",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver.3.8アップデート開催期間"
+      "notes": "Ver3.8前半新キャラクター"
     },
     {
-      "character": "Ver.4.0「鳴潮: 永遠に灯る残り火」",
-      "event": "大型バージョンアップデート",
-      "category": "version",
-      "start_date": "2026-12-22",
-      "end_date": null,
+      "character": "シグリカ",
+      "event": "共鳴者集音（前半復刻ガチャ）開始",
+      "category": "character",
+      "start_date": "2026-11-12",
+      "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "公式発表済みの年間大型新章アップデート"
+      "notes": "Ver3.8前半復刻キャラクター"
+    },
+    {
+      "character": "仇遠",
+      "event": "共鳴者集音（前半復刻ガチャ）開始",
+      "category": "character",
+      "start_date": "2026-11-12",
+      "end_date": "2026-12-21",
+      "confirmed": true,
+      "notes": "Ver3.8前半復刻キャラクター"
+    },
+    {
+      "character": "ララバイ",
+      "event": "武器集音（前半ガチャ）開始",
+      "category": "weapon",
+      "start_date": "2026-11-12",
+      "end_date": "2026-12-21",
+      "confirmed": true,
+      "notes": "リリーのモチーフ星5拳銃"
+    },
+    {
+      "character": "ソル・スウォーンの注釈 / スパイラルコイル",
+      "event": "武器集音（前半復刻ガチャ）開始",
+      "category": "weapon",
+      "start_date": "2026-11-12",
+      "end_date": "2026-12-21",
+      "confirmed": true,
+      "notes": "シグリカのモチーフ武器等"
+    },
+    {
+      "character": "破敵の鋭竹 / 傲寒鐘",
+      "event": "武器集音（前半復刻ガチャ）開始",
+      "category": "weapon",
+      "start_date": "2026-11-12",
+      "end_date": "2026-12-21",
+      "confirmed": true,
+      "notes": "仇遠のモチーフ武器等"
     },
     {
       "character": "秧秧・玄翎",
-      "event": "復刻キャラクターバナー開催",
+      "event": "共鳴者集音（後半復刻ガチャ）開始",
       "category": "character",
-      "start_date": null,
+      "start_date": "2026-12-21",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver.3.8第二期（後半）復刻ピックアップ"
+      "notes": "Ver3.8後半復刻キャラクター（バージョン終了まで）"
     },
     {
       "character": "穂穂",
-      "event": "復刻キャラクターバナー開催",
+      "event": "共鳴者集音（後半復刻ガチャ）開始",
       "category": "character",
-      "start_date": null,
+      "start_date": "2026-12-21",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver.3.8第二期（後半）復刻ピックアップ"
+      "notes": "Ver3.8後半復刻キャラクター（バージョン終了まで）"
     },
     {
       "character": "緋雪",
-      "event": "復刻キャラクターバナー開催",
+      "event": "共鳴者集音（後半復刻ガチャ）開始",
       "category": "character",
-      "start_date": null,
+      "start_date": "2026-12-21",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver.3.8第二期（後半）復刻ピックアップ"
+      "notes": "Ver3.8後半復刻キャラクター（バージョン終了まで）"
     },
     {
       "character": "天つ蒼淵 / 雲棲みの翼",
-      "event": "復刻武器バナー開催",
+      "event": "武器集音（後半復刻ガチャ）開始",
       "category": "weapon",
-      "start_date": null,
+      "start_date": "2026-12-21",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver.3.8第二期（後半）秧秧・玄翎モチーフ武器ピックアップ"
+      "notes": "秧秧・玄翎のモチーフ武器等"
     },
     {
       "character": "夕霞の飲露 / たゆたう輝き",
-      "event": "復刻武器バナー開催",
+      "event": "武器集音（後半復刻ガチャ）開始",
       "category": "weapon",
-      "start_date": null,
+      "start_date": "2026-12-21",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver.3.8第二期（後半）穂穂モチーフ武器ピックアップ"
+      "notes": "穂穂のモチーフ武器等"
     },
     {
       "character": "灼霜 / 赤いスズラン",
-      "event": "復刻武器バナー開催",
+      "event": "武器集音（後半復刻ガチャ）開始",
       "category": "weapon",
-      "start_date": null,
+      "start_date": "2026-12-21",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver.3.8第二期（後半）緋雪モチーフ武器ピックアップ"
+      "notes": "緋雪のモチーフ武器等"
     },
     {
-      "character": "追憶の響きⅡ（ツバキ / ロココ / フィービー / ブラント）",
-      "event": "選抜復刻キャラクターバナー開催",
+      "character": "ツバキ / ロココ / フィービー / ブラント",
+      "event": "追憶の響きⅡ（復刻セレクト集音）開催",
       "category": "character",
-      "start_date": "2026-12-12",
+      "start_date": "2026-11-12",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver.3.8期間中に開催される選択型復刻集音"
-    },
-    {
-      "character": "反響が刻む追憶Ⅱ（春裁ち / トラジコメーディア / 光のハルモニア / エンドレスボヤージュ）",
-      "event": "選抜復刻武器バナー開催",
-      "category": "weapon",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-21",
-      "confirmed": true,
-      "notes": "Ver.3.8期間中に開催される選択型復刻武器集音"
+      "notes": "Ver3.8期間中の選択式復刻ガチャ"
     },
     {
       "character": "アンナ",
-      "event": "新キャラクター実装・バナー開催",
+      "event": "バージョンアップデートと共鳴者実装",
       "category": "character",
-      "start_date": "2026-12-22",
+      "start_date": "2025-12-22",
       "end_date": null,
-      "confirmed": false,
-      "notes": "Ver.4.0前半実装予想（キャラ発表自体は公式確定）"
+      "confirmed": true,
+      "notes": "Ver4.0前半実装予定（公式発表済み）"
     },
     {
       "character": "ルシェル",
-      "event": "新キャラクター実装・バナー開催",
+      "event": "共鳴者実装",
       "category": "character",
-      "start_date": null,
+      "start_date": "2027-01-15",
       "end_date": null,
       "confirmed": false,
-      "notes": "Ver.4.0後半（2027年1月中旬）実装予想（キャラ発表自体は公式確定）"
+      "notes": "Ver4.0後半実装想定"
     },
     {
-      "character": "エイプリル",
-      "event": "新キャラクター実装",
-      "category": "character",
-      "start_date": null,
+      "character": "鳴潮: 永遠に灯る残り火",
+      "event": "バージョン4.0アップデート配信",
+      "category": "version",
+      "start_date": "2025-12-22",
       "end_date": null,
-      "confirmed": false,
-      "notes": "Ver.4.0以降実装予定のネオユニオン新キャラクター"
-    },
-    {
-      "character": "ゴルディア",
-      "event": "新キャラクター実装",
-      "category": "character",
-      "start_date": null,
-      "end_date": null,
-      "confirmed": false,
-      "notes": "Ver.4.0以降実装予定のネオユニオン新キャラクター"
-    },
-    {
-      "character": "ケアン",
-      "event": "新キャラクター実装",
-      "category": "character",
-      "start_date": null,
-      "end_date": null,
-      "confirmed": false,
-      "notes": "Ver.4.0以降実装予定のネオユニオン新キャラクター"
-    },
-    {
-      "character": "I.YA",
-      "event": "新キャラクター実装",
-      "category": "character",
-      "start_date": null,
-      "end_date": null,
-      "confirmed": false,
-      "notes": "Ver.4.0以降実装予定のネオユニオン新キャラクター"
-    },
-    {
-      "character": "シミュシス",
-      "event": "新キャラクター実装",
-      "category": "character",
-      "start_date": null,
-      "end_date": null,
-      "confirmed": false,
-      "notes": "Ver.4.0以降実装予定のネオユニオン新キャラクター"
+      "confirmed": true,
+      "notes": "Ver4.0年間大型新章の配信開始日"
     },
     {
       "character": "過ぎし夢のプレゼント",
-      "event": "ログインイベント開催",
+      "event": "ログインボーナスイベント開催",
       "category": "event",
       "start_date": "2026-11-12",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "金髓の波模様・唱喚の渦模様配布のログインボーナス"
+      "notes": "Ver3.8ログインイベント"
     },
     {
       "character": "第二ソラリス：題なき夢",
-      "event": "期間限定ミニイベント開催",
+      "event": "ミニイベント（シミュレーション育成）開催",
       "category": "event",
       "start_date": "2026-11-12",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "Ver.3.8テーマイベント（学園シミュレーション育成）"
+      "notes": "Ver3.8イベント"
+    },
+    {
+      "character": "ラハイロイブロック・逆転",
+      "event": "ミニイベント（パズル）開催",
+      "category": "event",
+      "start_date": "2026-11-19",
+      "end_date": "2026-12-03",
+      "confirmed": true,
+      "notes": "Ver3.8イベント"
+    },
+    {
+      "character": "反響領域",
+      "event": "育成素材2倍ドロップイベント開催",
+      "category": "event",
+      "start_date": "2026-11-26",
+      "end_date": "2026-12-03",
+      "confirmed": true,
+      "notes": "仮想訓練・凝素領域報酬2倍"
     },
     {
       "character": "ブブ企画・準備",
-      "event": "期間限定ミニイベント開催",
+      "event": "ミニイベント（ミッション・ルーレット）開催",
       "category": "event",
       "start_date": "2026-12-03",
       "end_date": "2026-12-17",
       "confirmed": true,
-      "notes": "ミッション・ルーレットイベント"
+      "notes": "Ver3.8イベント"
     },
     {
       "character": "夢見の巡り",
-      "event": "期間限定戦闘イベント開催",
+      "event": "戦闘イベント開催",
       "category": "event",
       "start_date": "2026-12-03",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "指定キャラによる連続ステージ挑戦イベント"
+      "notes": "Ver3.8イベント"
     },
     {
       "character": "風のゆくさき",
-      "event": "ログインイベント開催",
+      "event": "ログインボーナスイベント開催",
       "category": "event",
       "start_date": "2026-12-07",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "星声300個がもらえるログインボーナス"
+      "notes": "Ver3.8イベント"
     },
     {
       "character": "響き渡る音弦",
-      "event": "無音区ドロップ2倍イベント開催",
+      "event": "無音区2倍ドロップイベント開催",
       "category": "event",
       "start_date": "2026-12-14",
       "end_date": "2026-12-21",
       "confirmed": true,
-      "notes": "1日3回まで無音区報酬が2倍"
+      "notes": "Ver3.8イベント"
     },
     {
-      "character": "追憶のプレゼント",
-      "event": "集音回数報酬イベント開催",
-      "category": "event",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-21",
-      "confirmed": true,
-      "notes": "共鳴者集音（追憶）の回数に応じて金髓の波模様を獲得"
-    },
-    {
-      "character": "Ver.4.0予告特別通信",
-      "event": "公式情報番組配信",
-      "category": "event",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "confirmed": true,
-      "notes": "12月11日20:00配信予定のVer.4.0生放送"
-    },
-    {
-      "character": "JOYSOUNDコラボ",
-      "event": "外部コラボレーション開催",
-      "category": "event",
-      "start_date": "2026-11-11",
-      "end_date": null,
-      "confirmed": true,
-      "notes": "コンサート楽曲のカラオケ配信コラボ"
-    },
-    {
-      "character": "潮汐任務 第4章 第5幕「明日へ捧ぐ花束」",
-      "event": "メインストーリー新幕追加",
+      "character": "明日へ捧ぐ花束",
+      "event": "潮汐任務4章5幕の実装",
       "category": "story",
       "start_date": "2026-11-12",
       "end_date": null,
       "confirmed": true,
-      "notes": "Ver.3.8で追加されたメインストーリー"
+      "notes": "Ver3.8メインストーリー追加"
     }
   ]
 }
