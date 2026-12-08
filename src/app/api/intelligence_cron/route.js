@@ -7,7 +7,10 @@ export async function POST(request) {
   try {
     // 画面の「今すぐ即時発掘」ボタンからは ?force=1 が付く。
     // 定期 cron からの呼び出しには付かないので、収集側の間隔ガードが効いたままになる。
-    const force = new URL(request.url).searchParams.get('force') === '1';
+    // force は間隔ガードを飛ばして Gemini の無料枠を使うので、鍵（APP_SECRET）がある場合だけ受ける。
+    // 鍵の照合そのものは src/proxy.js が済ませている。鍵の無い手元の dev では force を無視する。
+    const force = Boolean(process.env.APP_SECRET)
+      && new URL(request.url).searchParams.get('force') === '1';
 
     await dispatchWorkflow('trigger-intelligence', {
       source: 'Vercel-Intelligence-Cron (POST)',

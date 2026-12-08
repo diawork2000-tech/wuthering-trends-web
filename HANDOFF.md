@@ -2,7 +2,7 @@
 
 **まずこの冒頭の2節だけ読めば足ります。** その下は古い順の作業記録（消さずに残している経緯）です。
 
-## ◆ 今の状態（2026-11-30 更新）
+## ◆ 今の状態（2026-12-08 更新）
 
 | 仕組み | 状態 | 動き方 |
 |---|---|---|
@@ -13,14 +13,29 @@
 | 競合の日程 `src/data/rival_schedule.json` | 正常。11/28 に予備モデルでの解析を本番で確認 | 同上 |
 | X の収集（`x_watch.json`） | 14アカウント | 公式は `official_accounts.json` |
 | Notion | YT・YT登録・WEB の3DBは親ページ「鳴潮トレンド収集」の下（J-5） | DBのIDは移動前と同じ |
+| 公開サイトの書き込み口 | **鍵つき（12-08）。APP_SECRET を Vercel に入れるまで、保存・削除・起動は止まる** | 閲覧は鍵なし。K-1 |
+| 保険の定期実行 | 外部 cron が止まったときだけ本体を動かす（12-08） | 動画は3時間おき :23、WEB は2時間おき :47。K-3 |
 
 **ほかのセッションとの約束（守ること）**
 - MY/台本作成-資料館が Notion のトレンドDBと `upcoming_schedule.json` を読んでいる。**Notion の欄名や JSON の項目名を変えるときは、先に MY/台本作成-マスターへ1行**。
 - YouTube のキーは共有で、資料館が1日1,000単位・検索30回まで使う。
-- `AGENTS.md`・`.agents/`・`.claude/`・`skills-lock.json` は別のセッションのものなので触らない。コミットはファイル名を指定して足す。
+- `AGENTS.md`・`.agents/`・`.claude/`・`skills-lock.json` は別のセッションのものなので触らない（`.claude/`・`.agents/` は 12-08 から .gitignore 済み）。コミットはファイル名を指定して足す。
 - 手元のフォルダは自動では最新にならない。作業前に必ず GitHub から取り込む（巡回が毎時コミットしているため）。
 
-## ◆ 次にやること（どれも急ぎではない。オーナーに頼まれたら着手）
+## ◆ 次にやること
+
+**オーナーにしかできないこと（急ぎ）**
+- A. Vercel の環境変数に `APP_SECRET` を入れる（値はオーナーが決める長い文字列）→ 再デプロイ → サイトを `?key=その値` 付きで一度開く。これで画面からの保存・ピックアップ・即時発掘が戻る（K-1）。
+- B. GitHub の鍵（PAT）の期限を確かめる。github.com/settings/tokens で、Vercel の `GITHUB_PAT` と外部 cron（cron-job.org）が使っている鍵の期限を見て、下の表に書く（K-3）。
+
+| 鍵 | 置き場 | 期限 |
+|---|---|---|
+| `GITHUB_PAT` | Vercel の環境変数（設定の保存・巡回の起動） | 未確認（12-08。Claude は GitHub にログインできず読めなかった） |
+| 外部 cron の鍵 | cron-job.org の要求ヘッダー（repository_dispatch） | 未確認 |
+
+期限が切れても、保険の定期実行（K-3）が収集を続ける。ただし画面からの保存・起動は止まる。
+
+**頼まれたら着手（急ぎではない）**
 
 1. **BiliBili・Weibo の公式投稿が取れていない**（HTTP 412/503。G-5）。
 2. **まれに同じ行が二重に入る**（原因は未調査。件数は少ない）。
@@ -1215,3 +1230,39 @@ token が止まる危険が上がるため、オーナー判断で見送り。
   - A：日程表の解析も、混雑なら予備モデル（gemini-flash-lite-latest → gemini-3.5-flash）へ切り替える（`_generate_with_fallback`）。
   - B：`run_intelligence.yml` に concurrency を足し、同時に動かすのは1本だけにした（重なった回は待たせる）。
 - 未確認：予備モデルへの切り替えは、本番で混雑が起きたときにしか確かめられない。ログの「予備モデル … で解析しました」で確認する。
+
+# 追記11 (2026-12-08): 4.0 準備の直し（オーナー決定・MY/台本作成-マスター経由、12-10 期限）
+
+## K-1. 公開サイトの書き込み口に鍵
+- `src/proxy.js` を作り直し、判定は `src/lib/write-guard.js` に分けた（`npm test` で確かめられる形）。
+- 鍵をかけるのは `/api/` への書き込み（GET・HEAD・OPTIONS 以外）だけ。画面と読み取りは鍵なし。
+- 鍵の渡し方は3つ：Cookie（画面を `?key=` 付きで一度開くと入る。1年有効）・`Authorization: Bearer`・`?key=`。
+- **本番で `APP_SECRET` が未設定なら書き込みは 503 で止める**（開けたままにしない）。手元の `npm run dev` は素通し。
+- `/api/intelligence_cron` の `force=1` は `APP_SECRET` があるときだけ受ける。
+- 外部から書き込み口を叩いているものは無い（外部 cron は GitHub を直接起動。script_forge はサイトを呼ばない）ので、鍵を入れても巡回は止まらない。
+- 確認：`tests/proxy.test.js` 7件。手元で `next build` → `APP_SECRET` 付きで `next start` し、鍵なしの PUT config・POST trigger が 401、閲覧が 200、正しい Cookie の PATCH が中まで届く（400＝中身の検査で止まり、何も書かない）ことを確かめた。
+
+## K-2. 日程表の誤りを収集の側で検査
+- 誤りの例（12-08 時点）：3.8 前半の終了日がバージョン終了日（12-21）、後半3人の開始日が空。マスターの確認時は前半の開始が 2025 年だった。
+- 原因の一つ：Gemini への依頼文に今日の日付が無く、年を前の年で補っていた。依頼文に今日の日付と「後半の開始日は前半の終了日から補う」「前半の終了日はバージョン終了日ではない」を足した。
+- `check_schedule_events()`（`intelligence_collector.py`）：開始日が空・日付として読めない・半年より前・1年以上先・開始＞終了を警告する。保存は止めない。ログに `[Schedule 検査]` で出し、件数を `notify_anomaly`（Discord。既定は無効）へ送る。
+- JSON の項目は増やしていない（資料館が読むため）。
+- テスト：`scraper/tests/test_schedule_check.py` 5件。
+
+## K-3. ワークフロー
+- 保険の `schedule:`：`update_trends.yml` は3時間おき :23、`run_intelligence.yml` は2時間おき :47。先に `guard` という小さな仕事が、外部の起動（repository_dispatch）が直近150分／60分以内に来ていれば本体を見送る。来ていなければ警告を出して本体を動かす。YouTube の割り当てと Gemini の無料枠を二重に使わないため。
+- `update_trends.yml` に concurrency を足した。両方とも concurrency は本体の仕事だけにかけている（全体にかけると、保険の回が待ち行列で外部の起動の回を押し出すため）。
+- RSSHub は `diygod/rsshub@sha256:e31421ad…` に固定（12-08 の latest。同日 20:01 の巡回で X 16アカウントから 283件の回収を確認）。上げるときは Docker Hub の tags から digest を取り、巡回1回で X の件数を確かめる。
+- PAT の期限は冒頭の表（未確認）。
+
+## K-4. AGENTS.md と .gitignore
+- `.gitignore` に `.claude/` と `.agents/` を足した。
+- **`AGENTS.md` の自己参照（手元の未保存の変更で、中身が `@AGENTS.md` の1行になっている）は直せていない。** 元に戻す操作が、別のセッションの変更を消す操作として自動の安全確認に止められたため。オーナーが了承すれば `git checkout -- AGENTS.md` で元の内容（Next.js の注意書き）に戻る。
+
+## K-5. YouTube 動画DBに公開日
+- 新しい欄は作らず、既にある `投稿日時`（date。SNS の行で使っていた）に YouTube の公開日（videos.list の publishedAt）を入れる。広告の行も同じ。欄が増えないので資料館への影響は無い。
+- 12-08 より前の YouTube の行は空のまま（遡って埋めてはいない。videos.list で50件1単位なので、頼まれれば安く埋められる）。
+- テスト：`scraper/tests/test_translation.py` に3件。
+
+## K-6. テスト
+- Python 143件・JS 18件、すべて成功。`next build` 成功。

@@ -130,3 +130,33 @@ class TestTranslateOnlyNewYouTubeRows(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPublishedDateIsWritten(unittest.TestCase):
+    """YouTube の行にも公開日（投稿日時）を入れる。2026-12-08 までは SNS の行だけだった。"""
+
+    def payload_for(self, video):
+        ok = mock.Mock(status_code=200)
+        with mock.patch.dict(os.environ, {"NOTION_API_KEY": "k", "NOTION_DATABASE_ID": "db"}), \
+             mock.patch.object(tc, "translate_if_needed", side_effect=lambda t: t), \
+             mock.patch.object(tc, "notion_request", return_value=ok) as req, \
+             mock.patch.object(tc.time, "sleep"):
+            tc.send_to_notion([video], "最新 (Shorts)", set())
+        return req.call_args.kwargs["json"]["properties"]
+
+    def base(self, **extra):
+        v = {"title": "t", "original_title": "t", "url": "https://www.youtube.com/watch?v=x",
+             "channel": "c", "thumbnail": ""}
+        v.update(extra)
+        return v
+
+    def test_youtube_published_at_goes_to_posted_column(self):
+        props = self.payload_for(self.base(published_at="2026-12-08T03:00:00Z"))
+        self.assertEqual(props["投稿日時"], {"date": {"start": "2026-12-08T03:00:00Z"}})
+
+    def test_sns_posted_at_wins(self):
+        props = self.payload_for(self.base(posted_at="2026-12-07T00:00:00Z", published_at="2026-12-08T00:00:00Z"))
+        self.assertEqual(props["投稿日時"]["date"]["start"], "2026-12-07T00:00:00Z")
+
+    def test_no_date_leaves_column_out(self):
+        self.assertNotIn("投稿日時", self.payload_for(self.base()))

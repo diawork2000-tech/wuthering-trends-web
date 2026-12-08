@@ -370,6 +370,39 @@ def is_real_date(text):
     return abs((d - now).days) <= 365 * 3
 
 
+def check_schedule_events(events, today=None):
+    """日程表の1件ずつを点検し、怪しいものを日本語の警告文の一覧で返す。
+
+    Gemini は年の分からない日付を前の年で補ったり（2026年11月の前半ガチャを 2025-11-12 にした）、
+    後半の開始日を空にしたりする（2026-12 に実害）。資料館や台本がこの表を読むので、
+    保存は止めずに、収集の側で気づけるようにする。
+    """
+    today = today or datetime.now(timezone.utc).date()
+    warnings = []
+    for e in events:
+        name = f"{e.get('character', '?')}（{e.get('event', '')}）"
+        start, end = e.get("start_date"), e.get("end_date")
+        parsed = {}
+        for label, value in (("開始", start), ("終了", end)):
+            if value in (None, ""):
+                continue
+            try:
+                parsed[label] = datetime.strptime(str(value), "%Y-%m-%d").date()
+            except ValueError:
+                warnings.append(f"{name}: {label}日が日付として読めない（{value}）")
+        if not start:
+            warnings.append(f"{name}: 開始日が空")
+        s, t = parsed.get("開始"), parsed.get("終了")
+        # 半年より前に始まった出来事は、表に載る「開催中・予定」としては不自然。年の取り違えを疑う。
+        if s and (today - s).days > 183:
+            warnings.append(f"{name}: 開始日 {start} が古すぎる（年の誤りの疑い）")
+        if s and (s - today).days > 365:
+            warnings.append(f"{name}: 開始日 {start} が1年以上先（年の誤りの疑い）")
+        if s and t and s > t:
+            warnings.append(f"{name}: 開始日 {start} が終了日 {end} より後")
+    return warnings
+
+
 def merge_version_entry(prev, new):
     """同じバージョンの行を項目単位で統合する。
 
@@ -833,8 +866,12 @@ class IntelligenceEngine:
             "あなたはゲーム『鳴潮 (Wuthering Waves)』の情報整理担当です。\n"
             "以下は攻略Wiki・イベント一覧ページ等から取得した生テキストです。ここから「今後実装予定・および現在"
             "開催中のキャラクター・武器・バージョン・期間限定イベント・ストーリー章」のスケジュールを抽出してください。\n\n"
+            f"今日の日付は {datetime.now(timezone.utc).strftime('%Y-%m-%d')} です。\n\n"
             "【指示】\n"
-            "1. 日付は可能なら YYYY-MM-DD 形式に正規化する。年が不明なら文脈から補い、それでも不明なら null。\n"
+            "1. 日付は可能なら YYYY-MM-DD 形式に正規化する。年が書かれていない日付は、今日の日付を基準に"
+            "「開催中または今後」として自然な年で補う（去年の年を当てはめない）。それでも不明なら null。\n"
+            "   前半・後半に分かれるガチャは、後半の開始日が明記されていなくても前半の終了日の翌日など"
+            "文脈から分かる場合は埋める。前半の end_date は前半の終了日（バージョン終了日ではない）。\n"
             "2. わかる場合は end_date（バナー終了日・イベント終了日等）も入れる。\n"
             "   個別の終了日が書かれていなくても、そのバージョンの終了日が分かる場合は"
             "それを end_date に入れてよい（ガチャ・イベントはバージョン終了と同時に終わるため）。\n"
@@ -879,6 +916,11 @@ class IntelligenceEngine:
                     "events": events
                 }, f, ensure_ascii=False, indent=2)
             print(f"  [Schedule Success] {len(events)}件の実装予定を抽出・保存しました")
+            problems = check_schedule_events(events)
+            for p in problems:
+                print(f"  [Schedule 検査] {p}")
+            if problems:
+                notify_anomaly(f"日程表に怪しい日付が{len(problems)}件あります（例: {problems[0]}）")
         except Exception as e:
             print(f"  [Warning] スケジュール解析に失敗: {e}")
 

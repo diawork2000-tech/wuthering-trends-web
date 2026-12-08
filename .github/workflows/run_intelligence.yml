@@ -4,16 +4,50 @@ on:
   workflow_dispatch: # 手動テストボタン
   repository_dispatch:
     types: [trigger-intelligence] # Webやcron-job.org(30分おき等)からの着信トリガー
+  # 保険。ふだんは外部の cron が15分おきに起動する。それが止まったときだけ guard が本体を動かす。
+  schedule:
+    - cron: '47 */2 * * *'
 
 # 15分おきの起動が前の回の終わらないうちに重なると、両方が intelligence_logs.json 等を
 # 書き換えて保存がぶつかり、後の回の結果（日程表など）が捨てられる（2026-11-22 に発生）。
-# 同時に動かすのは1本だけにし、重なった回は前の回が終わるまで待たせる。
-concurrency:
-  group: run-intelligence
-  cancel-in-progress: false
+# 同時に動かすのは1本だけにし、重なった回は前の回が終わるまで待たせる（下の run-intelligence の concurrency）。
 
 jobs:
+  # 保険の定期実行のときだけ動く見張り。外部の起動（repository_dispatch）が直近 60 分以内に
+  # 来ていれば本体を見送る。来ていなければ外部の起動が止まっているとみなし、本体を動かす。
+  # 同じ回を二重に走らせて Gemini の無料枠 を無駄にしないため。
+  guard:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - name: 外部の起動が生きているか確かめる
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          last=$(gh run list -R "$GITHUB_REPOSITORY" --workflow run_intelligence.yml --event repository_dispatch --limit 1 --json createdAt -q '.[0].createdAt' || true)
+          if [ -n "$last" ] && [ $(( $(date +%s) - $(date -d "$last" +%s) )) -lt $(( 60 * 60 )) ]; then
+            echo "外部の起動は動いている（最後: $last）。保険の実行は見送る"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::外部の起動が 60 分以上来ていない（最後: ${last:-記録なし}）。保険で本体を動かす"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   run-intelligence:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
+    # 見張り（guard）は待たせず、本体だけを1本ずつにする。全体にかけると、保険の回が
+    # 待ち行列で外部の起動の回を押し出してしまう。
+    concurrency:
+      group: run-intelligence
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     permissions:
       contents: write # 必須：キャッシュID等更新後の設定ファイルを自動保存するため

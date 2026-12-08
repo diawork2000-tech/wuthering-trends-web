@@ -65,3 +65,7 @@ scraper/purge_ads_audit.log
 scraper/purge_sns_audit.log
 scraper/purge_duplicates_audit.log
 scraper/retranslate_audit.log
+
+# Claude・各種エージェントの手元の設定（セッションごとの設定で、リポジトリには載せない）
+.claude/
+.agents/

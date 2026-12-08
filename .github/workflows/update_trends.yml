@@ -4,11 +4,49 @@ on:
   workflow_dispatch: # 手動実行用ボタン
   repository_dispatch:
     types: [trigger-scraper] # Webアプリ・外部からのAPI経由での実行トリガー
+  # 保険。ふだんは外部の cron が毎時 :01 に起動する。外部の cron やその鍵（PAT）が止まったときだけ、
+  # 下の guard が見て本体を動かす。GitHub の定期実行は混むと遅れるので、毎時の代わりにはしない。
+  schedule:
+    - cron: '23 */3 * * *'
 
-
+# 2本が重なると logs.json の保存がぶつかる。重なった回は前の回が終わるまで待たせる（下の run-scraper の concurrency）。
 
 jobs:
+  # 保険の定期実行のときだけ動く見張り。外部の起動（repository_dispatch）が直近 150 分以内に
+  # 来ていれば本体を見送る。来ていなければ外部の起動が止まっているとみなし、本体を動かす。
+  # 同じ回を二重に走らせて YouTube の割り当て を無駄にしないため。
+  guard:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - name: 外部の起動が生きているか確かめる
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          last=$(gh run list -R "$GITHUB_REPOSITORY" --workflow update_trends.yml --event repository_dispatch --limit 1 --json createdAt -q '.[0].createdAt' || true)
+          if [ -n "$last" ] && [ $(( $(date +%s) - $(date -d "$last" +%s) )) -lt $(( 150 * 60 )) ]; then
+            echo "外部の起動は動いている（最後: $last）。保険の実行は見送る"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::外部の起動が 150 分以上来ていない（最後: ${last:-記録なし}）。保険で本体を動かす"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   run-scraper:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
+    # 見張り（guard）は待たせず、本体だけを1本ずつにする。全体にかけると、保険の回が
+    # 待ち行列で外部の起動の回を押し出してしまう。
+    concurrency:
+      group: update-trends
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     permissions:
       contents: write # 必須：作成した logs.json をGitHubリポジトリへPush保存できるようにする権限！
@@ -35,6 +73,9 @@ jobs:
       # X は RSSHub がブラウザを使わず auth_token 1つで読めるため、毎回の起動で足りる
       # （lib/routes/twitter/user.ts は requirePuppeteer: false）。公開リポジトリなので費用はかからない。
       # 起動に失敗しても収集本体は止めない。YouTube・広告・Reddit はそのまま動く。
+      # イメージは版を固定する（2026-12-08 の latest。同日の巡回で X 16アカウントから回収を確認）。
+      # latest のままだと、向こうの更新で X の読み方が変わった日に黙って0件になりうる。
+      # 上げるときは Docker Hub の diygod/rsshub の tags から digest を取り、巡回1回で X の件数を確かめる。
       - name: Start RSSHub for this run
         id: rsshub
         continue-on-error: true
@@ -45,7 +86,7 @@ jobs:
           docker run -d --name rsshub -p 1200:1200 \
             -e NODE_ENV=production \
             -e TWITTER_AUTH_TOKEN \
-            diygod/rsshub
+            diygod/rsshub@sha256:e31421ade5d8279a6f7f9c21866aa2502b8149afdc7519ef05209ee177bc80b6
           for i in $(seq 1 45); do
             if curl -sf http://localhost:1200/healthz > /dev/null; then
               echo "RSSHub ready (${i} checks)"

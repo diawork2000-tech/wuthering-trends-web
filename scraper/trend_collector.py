@@ -857,8 +857,11 @@ def send_to_notion(video_list, category, existing_urls):
             payload["properties"]["動画URL"] = {
                 "rich_text": [{"text": {"content": video["video_url"][:1900]}}]
             }
-        if video.get("posted_at"):
-            payload["properties"]["投稿日時"] = {"date": {"start": video["posted_at"]}}
+        # SNS は posted_at、YouTube（広告を含む）は videos.list の publishedAt を published_at に持つ。
+        # どちらも「世に出た日時」なので同じ欄に入れる（2026-12-08 までは YouTube の行だけ空だった）。
+        posted = video.get("posted_at") or video.get("published_at")
+        if posted:
+            payload["properties"]["投稿日時"] = {"date": {"start": posted}}
         if video.get("original_title"):
             payload["properties"]["原文"] = {
                 "rich_text": [{"text": {"content": video["original_title"][:1900]}}]
