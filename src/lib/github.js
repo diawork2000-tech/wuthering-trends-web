@@ -105,3 +105,24 @@ export async function dispatchWorkflow(eventType, clientPayload = {}) {
   }
   return true;
 }
+
+/**
+ * そのワークフローが最後に起動されてからの分数。調べられなければ null（呼び出し側は起動を許す）。
+ * 鍵なしで受ける起動口（/api/cron・/api/intelligence_cron）の間引きに使う。
+ * 数えるのは repository_dispatch の回だけ。保険の定期実行（schedule）の回まで数えると、毎時の起動が間引かれてしまう。
+ */
+export async function minutesSinceLastRun(workflowFile) {
+  try {
+    const pat = requirePat();
+    const res = await fetch(
+      `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/actions/workflows/${workflowFile}/runs?per_page=1&event=repository_dispatch`,
+      { headers: authHeaders(pat), cache: 'no-store' }
+    );
+    if (!res.ok) return null;
+    const created = (await res.json()).workflow_runs?.[0]?.created_at;
+    if (!created) return null;
+    return (Date.now() - new Date(created).getTime()) / 60000;
+  } catch {
+    return null;
+  }
+}

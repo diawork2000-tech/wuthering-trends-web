@@ -1,16 +1,34 @@
 import { NextResponse } from 'next/server';
-import { dispatchWorkflow } from '@/lib/github';
+import { dispatchWorkflow, minutesSinceLastRun } from '@/lib/github';
+import { hasCredential } from '@/lib/write-guard';
 
-// POST のみを受け付ける（理由は /api/cron と同じ）。
+// 外部の cron（cron-job.org）が15分おきに鍵なしで POST する巡回の起動口（src/lib/write-guard.js の OPEN_CRON_PATHS）。
 // 外部 cron から叩く場合は HTTP メソッドを POST に設定すること。
+// 鍵が無いぶん、前の回から 10 分以内の起動は跳ね返す（第三者に叩かれても回数が増えないように）。
+const MIN_INTERVAL_MINUTES = 10;
+
 export async function POST(request) {
   try {
-    // 画面の「今すぐ即時発掘」ボタンからは ?force=1 が付く。
-    // 定期 cron からの呼び出しには付かないので、収集側の間隔ガードが効いたままになる。
-    // force は間隔ガードを飛ばして Gemini の無料枠を使うので、鍵（APP_SECRET）がある場合だけ受ける。
-    // 鍵の照合そのものは src/proxy.js が済ませている。鍵の無い手元の dev では force を無視する。
-    const force = Boolean(process.env.APP_SECRET)
-      && new URL(request.url).searchParams.get('force') === '1';
+    const url = new URL(request.url);
+    // 画面の「今すぐ即時発掘」ボタンからは ?force=1 が付く。force は間隔ガードを飛ばして
+    // Gemini の無料枠を使うので、鍵（APP_SECRET）を持つ呼び出しのときだけ受ける。
+    const force = url.searchParams.get('force') === '1' && hasCredential({
+      cookie: request.cookies.get('wt_access')?.value,
+      authorization: request.headers.get('authorization'),
+      key: url.searchParams.get('key'),
+      secret: process.env.APP_SECRET,
+    });
+
+    if (!force) {
+      const since = await minutesSinceLastRun('run_intelligence.yml');
+      if (since !== null && since < MIN_INTERVAL_MINUTES) {
+        return NextResponse.json({
+          success: true,
+          skipped: true,
+          message: `前の回から ${Math.round(since)} 分のため起動しませんでした（${MIN_INTERVAL_MINUTES} 分おき以上）`,
+        });
+      }
+    }
 
     await dispatchWorkflow('trigger-intelligence', {
       source: 'Vercel-Intelligence-Cron (POST)',

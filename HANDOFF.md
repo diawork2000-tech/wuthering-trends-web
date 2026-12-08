@@ -13,7 +13,7 @@
 | 競合の日程 `src/data/rival_schedule.json` | 正常。11/28 に予備モデルでの解析を本番で確認 | 同上 |
 | X の収集（`x_watch.json`） | 14アカウント | 公式は `official_accounts.json` |
 | Notion | YT・YT登録・WEB の3DBは親ページ「鳴潮トレンド収集」の下（J-5） | DBのIDは移動前と同じ |
-| 公開サイトの書き込み口 | **鍵つき（12-08）。APP_SECRET を Vercel に入れるまで、保存・削除・起動は止まる** | 閲覧は鍵なし。K-1 |
+| 公開サイトの書き込み口 | **鍵つき（12-08）。APP_SECRET を Vercel に入れるまで、画面からの保存・削除・ピックアップ・即時発掘は止まる** | 閲覧と、外部 cron の起動口2つは鍵なし（間引きつき）。K-1 |
 | 保険の定期実行 | 外部 cron が止まったときだけ本体を動かす（12-08） | 動画は3時間おき :23、WEB は2時間おき :47。K-3 |
 
 **ほかのセッションとの約束（守ること）**
@@ -26,14 +26,13 @@
 
 **オーナーにしかできないこと（急ぎ）**
 - A. Vercel の環境変数に `APP_SECRET` を入れる（値はオーナーが決める長い文字列）→ 再デプロイ → サイトを `?key=その値` 付きで一度開く。これで画面からの保存・ピックアップ・即時発掘が戻る（K-1）。
-- B. GitHub の鍵（PAT）の期限を確かめる。github.com/settings/tokens で、Vercel の `GITHUB_PAT` と外部 cron（cron-job.org）が使っている鍵の期限を見て、下の表に書く（K-3）。
+- B. GitHub の鍵（PAT）の期限を確かめる。github.com/settings/tokens で、Vercel の `GITHUB_PAT`（巡回の起動にも使う）の期限を見て、下の表に書く（K-3）。
 
 | 鍵 | 置き場 | 期限 |
 |---|---|---|
 | `GITHUB_PAT` | Vercel の環境変数（設定の保存・巡回の起動） | 未確認（12-08。Claude は GitHub にログインできず読めなかった） |
-| 外部 cron の鍵 | cron-job.org の要求ヘッダー（repository_dispatch） | 未確認 |
 
-期限が切れても、保険の定期実行（K-3）が収集を続ける。ただし画面からの保存・起動は止まる。
+期限が切れると外部 cron からの起動も止まるが、保険の定期実行（K-3）が収集を続ける。画面からの保存・起動は止まる。
 
 **頼まれたら着手（急ぎではない）**
 
@@ -1238,9 +1237,15 @@ token が止まる危険が上がるため、オーナー判断で見送り。
 - 鍵をかけるのは `/api/` への書き込み（GET・HEAD・OPTIONS 以外）だけ。画面と読み取りは鍵なし。
 - 鍵の渡し方は3つ：Cookie（画面を `?key=` 付きで一度開くと入る。1年有効）・`Authorization: Bearer`・`?key=`。
 - **本番で `APP_SECRET` が未設定なら書き込みは 503 で止める**（開けたままにしない）。手元の `npm run dev` は素通し。
-- `/api/intelligence_cron` の `force=1` は `APP_SECRET` があるときだけ受ける。
-- 外部から書き込み口を叩いているものは無い（外部 cron は GitHub を直接起動。script_forge はサイトを呼ばない）ので、鍵を入れても巡回は止まらない。
-- 確認：`tests/proxy.test.js` 7件。手元で `next build` → `APP_SECRET` 付きで `next start` し、鍵なしの PUT config・POST trigger が 401、閲覧が 200、正しい Cookie の PATCH が中まで届く（400＝中身の検査で止まり、何も書かない）ことを確かめた。
+- **誤りと訂正（12-08 21:10〜21:50 ごろ、巡回が止まった）**：外部 cron（cron-job.org）は GitHub を直接ではなく、
+  このサイトの `POST /api/cron`（毎時）と `POST /api/intelligence_cron`（15分おき）を鍵なしで叩いていた。
+  そこに鍵をかけたため、反映直後から巡回の起動が止まった（21:15・21:30 の回が無い）。
+  → この2つは鍵なしで受ける形に戻し（`OPEN_CRON_PATHS`）、代わりに各ルートで「前の外部起動から
+  40分（動画）／10分（WEB）以内なら起動しない」と間引く。第三者が何度叩いても回数は増えない。
+  数えるのは repository_dispatch の回だけ（保険の定期実行の回を数えると毎時の起動が間引かれるため）。
+  `force=1` は鍵を持つ呼び出しのときだけ受ける（画面の即時発掘ボタン。Cookie で判定）。
+  画面の「今すぐ収集」は鍵つきの `/api/trigger` のまま。script_forge はサイトを呼ばない。
+- 確認：`tests/proxy.test.js` 9件。手元で `next build` → `APP_SECRET` 付きで `next start` し、鍵なしの PUT config・POST trigger が 401、閲覧が 200、正しい Cookie の PATCH が中まで届く（400＝中身の検査で止まり、何も書かない）ことを確かめた。
 
 ## K-2. 日程表の誤りを収集の側で検査
 - 誤りの例（12-08 時点）：3.8 前半の終了日がバージョン終了日（12-21）、後半3人の開始日が空。マスターの確認時は前半の開始が 2025 年だった。
@@ -1265,4 +1270,4 @@ token が止まる危険が上がるため、オーナー判断で見送り。
 - テスト：`scraper/tests/test_translation.py` に3件。
 
 ## K-6. テスト
-- Python 143件・JS 18件、すべて成功。`next build` 成功。
+- Python 143件・JS 20件、すべて成功。`next build` 成功。

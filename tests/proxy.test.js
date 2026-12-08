@@ -4,14 +4,14 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { decideAccess } from '../src/lib/write-guard.js';
+import { decideAccess, hasCredential } from '../src/lib/write-guard.js';
 
 const SECRET = 'test-secret-value';
 const prod = (req) => decideAccess({ secret: SECRET, production: true, ...req });
 
 const WRITES = [['PUT', '/api/config'], ['DELETE', '/api/channels/abc'], ['PATCH', '/api/pickups'],
-  ['PATCH', '/api/intelligence/abc'], ['POST', '/api/trigger'], ['POST', '/api/cron'],
-  ['POST', '/api/intelligence_cron'], ['PUT', '/api/intelligence_config'], ['POST', '/api/channels']];
+  ['PATCH', '/api/intelligence/abc'], ['POST', '/api/trigger'],
+  ['PUT', '/api/intelligence_config'], ['POST', '/api/channels']];
 
 test('読み取りは鍵なしで通る', () => {
   for (const pathname of ['/', '/pickups', '/api/videos', '/api/pickups', '/api/config']) {
@@ -28,7 +28,7 @@ test('書き込みは鍵が無いと止める', () => {
 test('Cookie・Bearer・?key のどれかがあれば書き込める', () => {
   assert.equal(prod({ method: 'PUT', pathname: '/api/config', cookie: SECRET }), 'pass');
   assert.equal(prod({ method: 'POST', pathname: '/api/trigger', authorization: `Bearer ${SECRET}` }), 'pass');
-  assert.equal(prod({ method: 'POST', pathname: '/api/cron', key: SECRET }), 'pass');
+  assert.equal(prod({ method: 'POST', pathname: '/api/trigger', key: SECRET }), 'pass');
 });
 
 test('違う鍵は通さない', () => {
@@ -48,4 +48,18 @@ test('手元の dev では鍵が未設定でも書き込める', () => {
 test('画面を正しい ?key= 付きで開いたときだけ Cookie を入れる', () => {
   assert.equal(prod({ method: 'GET', pathname: '/pickups', key: SECRET }), 'set-cookie');
   assert.equal(prod({ method: 'GET', pathname: '/pickups', key: 'wrong' }), 'pass');
+});
+
+test('外部 cron の起動口2つは鍵なしで通す（閉じると巡回が止まる。間引きは各ルート）', () => {
+  for (const pathname of ['/api/cron', '/api/intelligence_cron']) {
+    assert.equal(prod({ method: 'POST', pathname }), 'pass', pathname);
+    assert.equal(decideAccess({ method: 'POST', pathname, production: true }), 'pass', `${pathname} 鍵未設定`);
+  }
+});
+
+test('force を受けるかの判定は鍵の有無で決まる', () => {
+  assert.equal(hasCredential({ key: SECRET, secret: SECRET }), true);
+  assert.equal(hasCredential({ cookie: SECRET, secret: SECRET }), true);
+  assert.equal(hasCredential({ key: 'wrong', secret: SECRET }), false);
+  assert.equal(hasCredential({ key: undefined, secret: undefined }), false);
 });

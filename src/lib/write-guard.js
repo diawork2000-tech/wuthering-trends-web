@@ -2,6 +2,16 @@
 
 const READ_METHODS = new Set(['GET', 'HEAD', 'OPTIONS']);
 
+// 外部の cron（cron-job.org）が鍵なしで叩いている巡回の起動口。ここを閉じると巡回が止まる（2026-12-08 に実害）。
+// 鍵の代わりに、各ルートが「前の回から間もない起動」を跳ね返して、第三者に叩かれても回数が増えないようにしている。
+export const OPEN_CRON_PATHS = new Set(['/api/cron', '/api/intelligence_cron']);
+
+/** 鍵を持っているか（Cookie・Bearer・?key のどれか）。 */
+export function hasCredential({ cookie, authorization, key, secret }) {
+  if (!secret) return false;
+  return cookie === secret || authorization === `Bearer ${secret}` || key === secret;
+}
+
 /**
  * @returns {'pass' | 'set-cookie' | 'deny' | 'no-secret'}
  *   pass       … そのまま通す
@@ -14,10 +24,9 @@ export function decideAccess({ method, pathname, key, cookie, authorization, sec
   if (secret && !isApi && key === secret) return 'set-cookie';
 
   const isWrite = isApi && !READ_METHODS.has(String(method).toUpperCase());
-  if (!isWrite) return 'pass';
+  if (!isWrite || OPEN_CRON_PATHS.has(pathname)) return 'pass';
 
   if (!secret) return production ? 'no-secret' : 'pass';
 
-  if (cookie === secret || authorization === `Bearer ${secret}` || key === secret) return 'pass';
-  return 'deny';
+  return hasCredential({ cookie, authorization, key, secret }) ? 'pass' : 'deny';
 }
