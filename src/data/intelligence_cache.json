@@ -3,31 +3,17 @@
   "items": [
     {
       "id": "card-0",
-      "title": "哥舒臨（かじょりん）の実装時期・性能・声優の予想情報",
+      "title": "GameWithによるシグリカの性能評価とおすすめビルド・編成ガイド",
       "sourceType": "鳴潮 アップデート＆公式発表ヘッドライン (4Gamer＆フ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ISnFoYk8zYjRFLVRWalJWZWlKMURPbTdkakJEN0xQT3dSV0Z0V1JaMVpYemxGMHFsSGVaNVdtc281YVdWS2RVOS0xYnRkZW5tSzYw?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nゲーム内に登場しながらプレイアブル化が待たれているキャラクター「哥舒臨（かじょりん）」について、いつ実装されるのかという時期の予測や、どのような性能になるか、どの声優が起用されるかといった各種予想情報を解説する企画。※元素材に具体的な実装日・数値・担当声優名などの詳細データは記載されていないため、予想テーマそのものを中心に取り上げる構成とする。",
-      "reason": "ストーリーや設定で注目を集める未実装キャラ「哥舒臨」の実装時期や性能への関心がユーザー間で非常に高く、予想・考察系の動画として強い引きがあるため。",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaVElhLUpuZkQ0UWIzaUZqTFlSa09od2lBY3lNZFFzanJzTGRxcFEwSVR2ZWtpekN4c0RHQUlDVVQxVjBQY2ctSTFkQnpSaG5TVlE4?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n提供された素材では、キャラクター「シグリカ」の総合評価、おすすめのパーティ編成、推奨される音骸セット、相性の良い武器についての解説が示されています。素材内に具体的な武器名・音骸名・数値データの言及はないため、シグリカの育成およびビルド方針に特化した攻略まとめ情報として整理されます。",
+      "reason": "キャラクター「シグリカ」の運用方法やおすすめ装備（音骸・武器）、パーティ構成に関する攻略情報は、育成やガチャを検討するプレイヤーからの検索・視聴需要が非常に高いため。",
       "score": 74,
       "viewCount": 0,
       "viewsPerHour": 0.0,
       "mentionCount": 1,
       "date": "2026-12-09",
-      "createdTime": "2026-12-09T13:03:24.527677+00:00"
-    },
-    {
-      "id": "card-1",
-      "title": "相里要（そうりよう）の評価とおすすめパーティ編成・音骸・武器ガイド",
-      "sourceType": "YouTubeショート 伸び悩み＆神プレイ解説フォーラム",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VVHZ0aWtURUdlYWtOdHdxUU81akZpWkJqdkxFWksxaV9lNG45Y0ZNRXBaT19aRE4yeDZuWDdjOVQ5THJyaUlsRm5obWhmR0g5eXZF?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n「相里要（そうりよう）」の総合評価を提示し、相性の良いおすすめパーティ編成、装備すべき音骸、適正武器の選び方を包括的に解説する企画。※元素材に具体的な武器名・音骸名・パーティメンバーの固有名詞や数値は記載されていないため、育成・ビルドの基本枠組みを網羅する構成とする。",
-      "reason": "相里要を運用・育成するにあたって、おすすめのパーティ構成や適正装備（武器・音骸）の情報を求めているプレイヤーの検索・視聴需要が高いため。",
-      "score": 64,
-      "viewCount": 0,
-      "viewsPerHour": 0.0,
-      "mentionCount": 1,
-      "date": "2026-12-09",
-      "createdTime": "2026-12-09T13:03:24.527707+00:00"
+      "createdTime": "2026-12-09T16:17:23.774641+00:00"
     }
   ]
 }
