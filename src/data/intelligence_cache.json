@@ -3,17 +3,31 @@
   "items": [
     {
       "id": "card-0",
-      "title": "KURO GAMES新作『バーン・ノア・ブレイズ』発表！機械と魔法の世界が舞台",
+      "title": "Ver.4.0第五章先行プレイ公開：ストライダーメカスーツによる飛行・潜水・共闘アクション",
       "sourceType": "鳴潮 アップデート＆公式発表ヘッドライン (4Gamer＆フ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XVjR5OEFXOTA1bVg1SFJoWERmMVZLMWd0Xzk5LUY3aVZZemxCNkpNRlhpclVyT3pFUm1KMk1MNFo3UmpOak5HVmVWX2Eza054VS1yNWxhMGllT3VYMjJXODdEZVFKRWI3N2c?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n『鳴潮』を手掛けるKURO GAMESによる新作タイトル『バーン・ノア・ブレイズ』が発表された。本作のジャンルはマルチプレイアクションであり、機械と魔法が交錯するファンタジー世界を舞台としている。現時点で判明している世界観設定やマルチプレイアクションというゲームジャンルについて取り上げ、開発元の新たな展開を速報として整理する。",
-      "reason": "『鳴潮』のプレイヤー層にとって開発元KURO GAMESの新規プロジェクト発表は極めて関心が高く、ゲーム性や世界観の方向性に注目が集まるため速報価値が高い。",
-      "score": 74,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRWh0eDBmSVk4UVFWSmhDQXExRmlreTRhYVg5aEtwN0V1WTdZUU9oV1lqMmdwM00waTNOYkhEZ19GdVhvdUR6T2VHTXJKWEZCNmR2MEpnaXNrNGFKTDdSZ09DOA?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nVer.4.0第五章の先行プレイ情報に関する詳細。記事内では新要素として「ストライダーメカスーツ」が提示されており、スーツを活用して空中を飛行するアクションや海中への潜水アクション、さらにスーツを駆使したバトルおよび共闘プレイが可能であることが取り上げられている。",
+      "reason": "今後のアップデート（Ver.4.0第五章）に関するメディア先行情報であり、ストライダーメカスーツによる新アクション（飛行・潜水・共闘）という大型コンテンツの実態にプレイヤーの注目が集まっているため。",
+      "score": 86,
       "viewCount": 0,
       "viewsPerHour": 0.0,
       "mentionCount": 1,
       "date": "2026-12-10",
-      "createdTime": "2026-12-10T11:34:30.068386+00:00"
+      "createdTime": "2026-12-10T14:46:59.506955+00:00"
+    },
+    {
+      "id": "card-1",
+      "title": "声痕（Tacet Mark）のアニメーションに見られる3つの段階",
+      "sourceType": "YouTube競合 (別枠全件枠)",
+      "sourceUrl": "https://www.youtube.com/watch?v=ruqTIWvzwtA",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n『鳴潮』における重要な意匠である「声痕（Tacet Mark）」のアニメーションが持つ3つの段階（3 stages）に焦点を当てた解説・展示動画。ゲームプレイ中には見落としがちな細部のグラフィックや発光・動作アニメーションの推移を短尺で比較・提示している。",
+      "reason": "キャラクターデザインの核心的ディテールである「声痕」の細かい演出差にフォーカスしており、通常プレイでは気づきにくい細部へのこだわりを提示することで、ファンの知的好奇心と視覚的満足度を短時間で刺激し高評価を獲得しているため。",
+      "score": 72,
+      "viewCount": 1261,
+      "viewsPerHour": 99.7,
+      "mentionCount": 1,
+      "date": "2026-12-10",
+      "createdTime": "2026-12-10T14:46:59.506982+00:00"
     }
   ]
 }
