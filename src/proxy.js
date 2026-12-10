@@ -14,7 +14,8 @@ import { NextResponse } from 'next/server';
 //   2. ブラウザで https://<app>/?key=<APP_SECRET> を一度開く
 //      → Cookie が入り、以降はいつも通り URL を開くだけで保存・削除・起動ができる
 //   3. 外部から書き込み口を叩く場合は ?key=<APP_SECRET> か Authorization: Bearer <APP_SECRET> を付ける
-//      （2026-12 時点で外部から叩いているものは無い。外部の cron は GitHub を直接起動している）
+//      （例外は外部の cron（cron-job.org）が叩く /api/cron と /api/intelligence_cron。鍵なしで受け、各ルートの間引きで守る。
+//        ここに鍵をかけると巡回が止まる。2026-12-08 に実際に約35分止めた）
 //
 // APP_SECRET が無い本番では、書き込みを止める（開けたままにしない）。手元の npm run dev だけは素通しにする。
 

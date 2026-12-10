@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { dispatchWorkflow, minutesSinceLastRun } from '@/lib/github';
+import { dispatchWorkflow, minutesSinceLastRun, patExpiry } from '@/lib/github';
 
 // 外部の cron（cron-job.org）が毎時、鍵なしで POST する巡回の起動口（src/lib/write-guard.js の OPEN_CRON_PATHS）。
 // POST のみを受け付ける。GET を残しておくと、クローラーやリンクプレビューが URL を踏むだけで収集が起動してしまう。
@@ -14,6 +14,7 @@ export async function POST() {
       return NextResponse.json({
         success: true,
         skipped: true,
+        pat_expires: await patExpiry(),
         message: `前の回から ${Math.round(since)} 分のため起動しませんでした（${MIN_INTERVAL_MINUTES} 分おき以上）`,
       });
     }
@@ -27,6 +28,7 @@ export async function POST() {
     return NextResponse.json({
       success: true,
       message: 'Hourly Vercel Cron successfully triggered trend collector on GitHub Actions.',
+      pat_expires: await patExpiry(),
       timestamp: new Date().toISOString(),
     });
   } catch (error) {

@@ -390,7 +390,8 @@ def check_schedule_events(events, today=None):
                 parsed[label] = datetime.strptime(str(value), "%Y-%m-%d").date()
             except ValueError:
                 warnings.append(f"{name}: {label}日が日付として読めない（{value}）")
-        if not start:
+        # 終了日があるのに開始日が無い行だけを疑う。両方空なのは「実装日が未発表の新キャラ」で、空が正しい。
+        if not start and end:
             warnings.append(f"{name}: 開始日が空")
         s, t = parsed.get("開始"), parsed.get("終了")
         # 半年より前に始まった出来事は、表に載る「開催中・予定」としては不自然。年の取り違えを疑う。

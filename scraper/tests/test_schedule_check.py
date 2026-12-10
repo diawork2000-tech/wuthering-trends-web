@@ -28,6 +28,9 @@ class ScheduleCheckTest(unittest.TestCase):
         self.assertEqual(len(w), 1)
         self.assertIn("開始日が空", w[0])
 
+    def test_unannounced_character_is_not_flagged(self):
+        self.assertEqual(check_schedule_events([ev(None, None, "エイプリル")], TODAY), [])
+
     def test_start_after_end_is_flagged(self):
         w = check_schedule_events([ev("2026-12-25", "2026-12-21")], TODAY)
         self.assertTrue(any("より後" in x for x in w))

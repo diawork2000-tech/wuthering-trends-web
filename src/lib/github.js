@@ -126,3 +126,21 @@ export async function minutesSinceLastRun(workflowFile) {
     return null;
   }
 }
+
+/**
+ * Vercel に入れてある GITHUB_PAT の期限を返す。
+ * GitHub は鍵つきの応答に github-authentication-token-expiration を添えるので、それを読むだけ（鍵の値は出さない）。
+ * 戻り値: 期限の文字列 / 'none'（期限なし）/ null（調べられなかった・鍵が無効）。起動の邪魔をしないよう例外は投げない。
+ */
+export async function patExpiry() {
+  try {
+    const res = await fetch('https://api.github.com/rate_limit', {
+      headers: authHeaders(requirePat()),
+      cache: 'no-store',
+    });
+    if (!res.ok) return null;
+    return res.headers.get('github-authentication-token-expiration') || 'none';
+  } catch {
+    return null;
+  }
+}
