@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-12 09:06:18",
+    "status": "Success",
+    "total_harvested": 110,
+    "final_selected": 2,
+    "breakdown": {
+      "YouTubeショート 伸び悩み＆神プレイ解説フォーラム": 1,
+      "YouTube競合 (別枠全件枠)": 1
+    },
+    "gemini_topic_status": "success",
+    "gemini_competitor_status": "success"
+  },
+  {
     "timestamp": "2026-12-12 05:47:34",
     "status": "Success",
     "total_harvested": 110,
@@ -594,14 +606,5 @@
     },
     "gemini_topic_status": "failed",
     "gemini_competitor_status": "success"
-  },
-  {
-    "timestamp": "2026-12-05 15:01:40",
-    "status": "Success",
-    "total_harvested": 105,
-    "final_selected": 0,
-    "breakdown": {},
-    "gemini_topic_status": "not_configured",
-    "gemini_competitor_status": "not_configured"
   }
 ]
