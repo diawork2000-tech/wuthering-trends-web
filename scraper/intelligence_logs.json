@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-13 11:03:49",
+    "status": "Success",
+    "total_harvested": 83,
+    "final_selected": 0,
+    "breakdown": {},
+    "gemini_topic_status": "not_configured",
+    "gemini_competitor_status": "not_configured"
+  },
+  {
     "timestamp": "2026-12-13 07:46:33",
     "status": "Success",
     "total_harvested": 104,
@@ -597,16 +606,5 @@
     },
     "gemini_topic_status": "success",
     "gemini_competitor_status": "success"
-  },
-  {
-    "timestamp": "2026-12-06 17:02:00",
-    "status": "Success",
-    "total_harvested": 117,
-    "final_selected": 1,
-    "breakdown": {
-      "鳴潮 アップデート＆公式発表ヘッドライン (4Gamer＆フ": 1
-    },
-    "gemini_topic_status": "failed",
-    "gemini_competitor_status": "no_items"
   }
 ]
