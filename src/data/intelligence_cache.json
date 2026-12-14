@@ -3,17 +3,73 @@
   "items": [
     {
       "id": "card-0",
-      "title": "ルシェルのダンスモーションへの注目と新キャラクター関連の話題",
-      "sourceType": "YouTube 鳴潮総合 ＆ 急上昇トレンド動画 (Webハ",
-      "sourceUrl": "https://www.youtube.com/shorts/LUk5WDKsjWg",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n素材内では、ルシェルのダンスの動きが高く評価されている点が提示されています。また、タグ情報として新キャラクターに関する言及（エイメス、ダーニャ、シグリカ、緋雪、景燃、カルテジアなど）が並べられており、キャラクターのモーションやビジュアルの魅力を中心としたショート形式のコンテンツとなっています。",
-      "reason": "新キャラクターやモーションのビジュアル面はショート動画で視覚的に引きが強く、キャラクターの動作に注目が集まるタイミングで視聴者の関心を集めやすいため。",
-      "score": 89,
+      "title": "フローヴァの評価とおすすめパーティ編成・音骸・武器の解説",
+      "sourceType": "鳴潮 最強攻略＆ティア掲示板 (GameWith等トレンド)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHRmV1MVQxd1JrajYxeGI1WThIby1zNEdxa2dZZzlWY1BBM0dzWHpibGJHSmdSQXhwMm5GUldDRl9FYlU1RGRyWjZjdExad2lMclhr?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n素材で明記されているフローヴァの性能評価を基点に、推奨されるパーティ編成、装備すべき音骸および武器の選択肢について整理して解説する。",
+      "reason": "キャラクターの育成方針や最適な装備・編成構成を調べているプレイヤー層の検索需要が高いため。",
+      "score": 72,
       "viewCount": 0,
       "viewsPerHour": 0.0,
       "mentionCount": 1,
-      "date": "2026-12-14",
-      "createdTime": "2026-12-14T22:50:26.111257+00:00"
+      "date": "2026-12-15",
+      "createdTime": "2026-12-15T02:04:52.298659+00:00"
+    },
+    {
+      "id": "card-1",
+      "title": "Ver4.0ガチャは誰を引くべきか？おすすめキャラの優先度解説",
+      "sourceType": "YouTubeショート 伸び悩み＆神プレイ解説フォーラム",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaS3VTYk5Ddnk3SzR5SEtaQy1xbVRLaFdTZ3dfUHgtM1d4QnFYeXlnTjZROUh5QndEM3BLUjRTY05VRF9hYjF3WXBwZUxnZ3FPdjFR?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nVer4.0ガチャで登場するキャラクター群の中から、誰を優先して引くべきかの判断基準およびおすすめキャラの選定理由を解説する。",
+      "reason": "ガチャの引き時に悩むユーザーが多く、リソース投入の判断基準を提示する企画は再生数と視聴維持率を伸ばしやすいため。",
+      "score": 72,
+      "viewCount": 0,
+      "viewsPerHour": 0.0,
+      "mentionCount": 1,
+      "date": "2026-12-15",
+      "createdTime": "2026-12-15T02:04:52.298691+00:00"
+    },
+    {
+      "id": "card-2",
+      "title": "凌陽(りんよう)の評価とおすすめパーティ編成・音骸・武器まとめ",
+      "sourceType": "Yahoo!ニュース・リアルタイム トレンド検索 (鳴潮炎上",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTWlFlcHc3LXQ4UHNmNmlNLThLX1dzSEEwS0dWWi1uTzVSMk5COElzdFNBMDNTTGFNc2wyZmJZbHNUa2VKVDlZWC1oOVBQeURaZ0xr?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n凌陽(りんよう)のキャラクター評価を踏まえ、強みを活かすためのおすすめパーティ編成、相性の良い音骸、最適な武器の組み合わせを解説する。",
+      "reason": "凌陽を所持しているプレイヤーが実践的なビルドやパーティの組み合わせ方を確認したいという需要が存在するため。",
+      "score": 70,
+      "viewCount": 0,
+      "viewsPerHour": 0.0,
+      "mentionCount": 1,
+      "date": "2026-12-15",
+      "createdTime": "2026-12-15T02:04:52.298706+00:00"
+    },
+    {
+      "id": "card-3",
+      "title": "夢見の巡りの攻略手順と報酬一覧まとめ",
+      "sourceType": "YouTubeショート 伸び悩み＆神プレイ解説フォーラム",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FM2hUckJzYmstWFJMUjdzVW1XLUt6d3Fxci1zV2ZnWEtQVDVFek0zSUxPWWtDSms4QjhRekpaNVJycVFXOWZzZkdUSjJ4dzZycm4w?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n「夢見の巡り」の効率的な進め方・攻略ポイントを説明し、クリアによって得られる各種報酬の内容を分かりやすく提示する。",
+      "reason": "イベントや特定コンテンツの消化手順と報酬の取りこぼしを防ぎたいプレイヤーによる情報確認ニーズが高いため。",
+      "score": 58,
+      "viewCount": 0,
+      "viewsPerHour": 0.0,
+      "mentionCount": 1,
+      "date": "2026-12-15",
+      "createdTime": "2026-12-15T02:04:52.298718+00:00"
+    },
+    {
+      "id": "card-4",
+      "title": "鳴潮のコラボ衣装と漂白者のウェディングドレスの魅力解説",
+      "sourceType": "YouTube競合 (別枠全件枠)",
+      "sourceUrl": "https://www.youtube.com/watch?v=Arkev-2MTD0",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n鳴潮のコラボ衣装および漂白者のウェディングドレスを取り上げ、そのビジュアルの完成度や魅力を前面に出して紹介する内容。",
+      "reason": "衣装・ビジュアル要素はショート動画における視覚的なフックが非常に強く、約337再生毎時を記録するなど高い注目度を集めているため。",
+      "score": 74,
+      "viewCount": 1968,
+      "viewsPerHour": 336.7,
+      "mentionCount": 1,
+      "date": "2026-12-15",
+      "createdTime": "2026-12-15T02:04:52.298765+00:00"
     }
   ]
 }
