@@ -1075,7 +1075,7 @@
   },
   "CR01571799881050226689": {
    "channel": "",
-   "misses": 1,
+   "misses": 2,
    "title": "",
    "video_id": ""
   },
@@ -1153,6 +1153,12 @@
    "channel_url": "https://www.youtube.com/@WutheringWaves",
    "title": "Wuthering Waves | Resonator Showcase | Lily — FORGET FEAR",
    "video_id": "UsMJGfLeNiA"
+  },
+  "CR01712255894428844033": {
+   "channel": "Wuthering Waves",
+   "channel_url": "https://www.youtube.com/@WW-op1vs",
+   "title": "WW-EN-V-TS-DS-3.8-多角色放松旋转福利-1920x1080.mp4",
+   "video_id": "5_2PQzuiBKc"
   },
   "CR01714570031397863425": {
    "channel": "Juice",
