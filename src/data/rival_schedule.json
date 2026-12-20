@@ -1,6 +1,6 @@
 {
   "_note": "競合タイトルのアップデート日程。鳴潮本体の予定(upcoming_schedule.json)とは別ファイルにしてある。混ぜるとネタのスコア計算(schedule_boost)が他ゲームの名前に反応してしまうため。versions は自動収集(collect_rival_schedule.py)が上書きするので、手で直す場合は confirmed:true の行だけにすること。",
-  "updated_at": "2026-12-19T13:52:21.497464+00:00",
+  "updated_at": "2026-12-20T15:54:47.494655+00:00",
   "games": [
     {
       "id": "genshin",
@@ -107,15 +107,6 @@
       "source": "https://wikiwiki.jp/zenless/%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%E5%B1%A5%E6%AD%B4",
       "versions": [
         {
-          "version": "3.3",
-          "title": "もう一度、空へと飛び立って",
-          "date": "2026-10-21",
-          "confirmed": true,
-          "new_character_first": true,
-          "new_character_second": true,
-          "note": ""
-        },
-        {
           "version": "3.4",
           "title": "ついには長き、日の終わり",
           "date": "2026-12-02",
@@ -182,40 +173,40 @@
   ],
   "source_health": {
     "genshin": {
-      "last_fetch_ok_at": "2026-12-19T13:51:08.425664+00:00",
+      "last_fetch_ok_at": "2026-12-20T15:49:21.178242+00:00",
       "consecutive_failures": 0,
-      "last_parse_ok_at": "2026-12-19T13:51:08.425664+00:00",
+      "last_parse_ok_at": "2026-12-20T15:49:21.178242+00:00",
       "consecutive_parse_empty": 0,
       "last_error_at": "2026-10-21T19:16:23.460291+00:00",
       "last_parse_empty_at": "2026-10-21T19:16:23.460291+00:00"
     },
     "hsr": {
-      "last_fetch_ok_at": "2026-12-19T13:51:08.425664+00:00",
+      "last_fetch_ok_at": "2026-12-20T15:49:21.178242+00:00",
       "consecutive_failures": 0,
-      "last_parse_ok_at": "2026-12-19T13:51:08.425664+00:00",
+      "last_parse_ok_at": "2026-12-20T15:49:21.178242+00:00",
       "consecutive_parse_empty": 0
     },
     "zzz": {
-      "last_fetch_ok_at": "2026-12-19T13:51:08.425664+00:00",
+      "last_fetch_ok_at": "2026-12-20T15:49:21.178242+00:00",
       "consecutive_failures": 0,
-      "last_parse_ok_at": "2026-12-19T13:51:08.425664+00:00",
+      "last_parse_ok_at": "2026-12-20T15:49:21.178242+00:00",
       "consecutive_parse_empty": 0,
       "last_error_at": "2026-10-21T19:16:23.460291+00:00",
       "last_parse_empty_at": "2026-10-21T19:16:23.460291+00:00"
     },
     "nte": {
-      "last_fetch_ok_at": "2026-12-19T13:51:08.425664+00:00",
+      "last_fetch_ok_at": "2026-12-20T15:49:21.178242+00:00",
       "consecutive_failures": 0,
-      "last_parse_ok_at": "2026-12-19T13:51:08.425664+00:00",
+      "last_parse_ok_at": "2026-12-20T15:49:21.178242+00:00",
       "consecutive_parse_empty": 0,
       "last_parse_empty_at": "2026-10-25T01:17:13.338452+00:00"
     },
     "endfield": {
-      "last_fetch_ok_at": "2026-12-19T13:51:08.425664+00:00",
+      "last_fetch_ok_at": "2026-12-20T15:49:21.178242+00:00",
       "consecutive_failures": 0,
       "last_parse_empty_at": "2026-12-16T08:02:01.473526+00:00",
       "consecutive_parse_empty": 0,
-      "last_parse_ok_at": "2026-12-19T13:51:08.425664+00:00",
+      "last_parse_ok_at": "2026-12-20T15:49:21.178242+00:00",
       "last_error_at": "2026-12-09T20:03:51.342207+00:00"
     }
   }
