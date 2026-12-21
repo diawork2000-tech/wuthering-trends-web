@@ -3,17 +3,31 @@
   "items": [
     {
       "id": "card-0",
-      "title": "鳴潮 12月21日付 - 徳島新聞デジタル",
+      "title": "ローソン×『鳴潮』コラボキャンペーン開催！クリアファイルやゲーム内アイテムが登場",
       "sourceType": "Yahoo!ニュース・リアルタイム トレンド検索 (鳴潮炎上",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oMlNzS2trS2tZQXZLdGpuT053Q1NlQlh4eVJkdGdQc3psNkVOOTktYlgxVHlrcmJSVWpBMlJzM1d1QXRkY1NRNlJ1MjBuMVl6QWstd0pR?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n鳴潮 12月21日付&nbsp;&nbsp;徳島新聞デジタル",
-      "reason": "約5時間前に出たばかりの新しい情報 ／ 競合が扱っている注目ワード「12」を含む",
-      "score": 78,
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rV0plRC1qNE1uczNzcmh5SlpoalNLVjEzSkgyYnV4RGdUbDBsNWpMcWtVVmp5Zm8wcWFFOGVqX2NoREhjM3F6bldOdDJtMGtTVUE0bm4xMk9rR0ZvN2J2a2NlbXZZbm04ZGN3c1lvbjd3aDVDbUlabzg5TnU?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nローソンと『鳴潮』のコラボレーションキャンペーンに関する情報です。素材記載の通り、本キャンペーンでは限定のクリアファイルやゲーム内で使用できるアイテムの配布・登場が予定されています。実店舗でのリアルイベント・グッズ展開とゲーム内特典の両面から注目を集めるタイアップ企画となっています。",
+      "reason": "リアル店舗とのタイアップ情報はプレイヤーの関心が高く、ゲーム内アイテムや限定グッズの入手を目的としたユーザーによる情報拡散・検索需要が見込めるため。",
+      "score": 66,
       "viewCount": 0,
       "viewsPerHour": 0.0,
       "mentionCount": 1,
       "date": "2026-12-21",
-      "createdTime": "2026-12-21T10:32:45.827078+00:00"
+      "createdTime": "2026-12-21T13:50:37.584334+00:00"
+    },
+    {
+      "id": "card-1",
+      "title": "アンナ夫人はギャンブル中毒？ゲーム内の小ネタに迫るショート動画",
+      "sourceType": "YouTube競合 (別枠全件枠)",
+      "sourceUrl": "https://www.youtube.com/watch?v=PolSdt0GWoc",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n投稿者deoxy.yによる『鳴潮』のショート動画です。タイトル「Lady Anna might be addicted to gambling（アンナ夫人はギャンブル中毒かもしれない）」の通り、作中のキャラクター・アンナ夫人に関するギャンブル関連の描写や挙動にフォーカスした内容となっています。現在1,543再生、高評価91件、毎時約122再生を記録しています。",
+      "reason": "ゲーム内の特定キャラクターやNPCに焦点を当てたユーモラスなミーム・小ネタ動画は、テンポよく視聴できるためショート動画プラットフォームで視聴維持率を稼ぎやすく、海外コミュニティも含めて拡散されやすいため。",
+      "score": 72,
+      "viewCount": 1543,
+      "viewsPerHour": 121.6,
+      "mentionCount": 1,
+      "date": "2026-12-21",
+      "createdTime": "2026-12-21T13:50:37.584390+00:00"
     }
   ]
 }
