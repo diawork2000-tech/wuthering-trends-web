@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2026-12-23 08:02:40",
+    "status": "Success",
+    "total_harvested": 133,
+    "final_selected": 3,
+    "breakdown": {
+      "Yahoo!ニュース・リアルタイム トレンド検索 (鳴潮炎上": 1,
+      "YouTube競合 (別枠全件枠)": 2
+    },
+    "gemini_topic_status": "failed",
+    "gemini_competitor_status": "success"
+  },
+  {
     "timestamp": "2026-12-23 04:54:29",
     "status": "Success",
     "total_harvested": 130,
@@ -598,18 +610,6 @@
     "breakdown": {
       "YouTube 鳴潮総合 ＆ 急上昇トレンド動画 (Webハ": 1,
       "Yahoo!ニュース・リアルタイム トレンド検索 (鳴潮炎上": 1
-    },
-    "gemini_topic_status": "failed",
-    "gemini_competitor_status": "no_items"
-  },
-  {
-    "timestamp": "2026-12-16 13:46:27",
-    "status": "Success",
-    "total_harvested": 101,
-    "final_selected": 2,
-    "breakdown": {
-      "Yahoo!ニュース・リアルタイム トレンド検索 (鳴潮炎上": 1,
-      "鳴潮 最強攻略＆ティア掲示板 (GameWith等トレンド)": 1
     },
     "gemini_topic_status": "failed",
     "gemini_competitor_status": "no_items"
