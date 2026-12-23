@@ -2315,7 +2315,7 @@
   },
   "CR03164628016470949889": {
    "channel": "",
-   "misses": 2,
+   "misses": 3,
    "title": "",
    "video_id": ""
   },
@@ -3140,7 +3140,7 @@
   },
   "CR04418176825251856385": {
    "channel": "",
-   "misses": 2,
+   "misses": 3,
    "title": "",
    "video_id": ""
   },
@@ -3479,7 +3479,7 @@
   },
   "CR04918076383889981441": {
    "channel": "",
-   "misses": 2,
+   "misses": 3,
    "title": "",
    "video_id": ""
   },
@@ -5549,7 +5549,7 @@
   },
   "CR07863008327725219841": {
    "channel": "",
-   "misses": 2,
+   "misses": 3,
    "title": "",
    "video_id": ""
   },
@@ -9348,6 +9348,12 @@
    "title": "Wuthering Waves × Cyberpunk: Edgerunners Collaboration Trailer | Dark Alley Legends",
    "video_id": "0bpXFeEkAoM"
   },
+  "CR12894795748893261825": {
+   "channel": "Wuthering Waves",
+   "channel_url": "https://www.youtube.com/@WutheringWaves",
+   "title": "Wuthering Waves: Embers of the Everbright",
+   "video_id": "SrGWmfpRzk4"
+  },
   "CR12898579340203130881": {
    "channel": "PGR",
    "channel_url": "https://www.youtube.com/@PunishingGrayRaven-uw4es",
@@ -10846,6 +10852,12 @@
    "title": "WW-EN-V-CQ-LYH-3.0-莫宁Poi横版新跑酷素材-1080x1080.mp4",
    "video_id": "GDwVGe5xwN0"
   },
+  "CR15072849118680317953": {
+   "channel": "Wuthering Waves",
+   "channel_url": "https://www.youtube.com/@WW-op1vs",
+   "title": "WW-EN-V-TS-LMJ-4.0-现实捕捉声骸(欧美专项)-1920x1080.mp4",
+   "video_id": "dbSCNWqezFk"
+  },
   "CR15075092809595748353": {
    "channel": "Wuthering Waves",
    "channel_url": "https://www.youtube.com/@WutheringWaves",
@@ -11147,7 +11159,7 @@
   },
   "CR15571904252388311041": {
    "channel": "",
-   "misses": 1,
+   "misses": 2,
    "title": "",
    "video_id": ""
   },
