@@ -1,6 +1,6 @@
 {
   "_note": "競合タイトルのアップデート日程。鳴潮本体の予定(upcoming_schedule.json)とは別ファイルにしてある。混ぜるとネタのスコア計算(schedule_boost)が他ゲームの名前に反応してしまうため。versions は自動収集(collect_rival_schedule.py)が上書きするので、手で直す場合は confirmed:true の行だけにすること。",
-  "updated_at": "2026-12-24T23:47:31.058695+00:00",
+  "updated_at": "2026-12-26T01:33:26.500264+00:00",
   "games": [
     {
       "id": "genshin",
@@ -174,39 +174,41 @@
   "source_health": {
     "genshin": {
       "last_fetch_ok_at": "2026-12-24T23:46:50.990409+00:00",
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_parse_ok_at": "2026-12-24T23:46:50.990409+00:00",
-      "consecutive_parse_empty": 0,
-      "last_error_at": "2026-10-21T19:16:23.460291+00:00",
-      "last_parse_empty_at": "2026-10-21T19:16:23.460291+00:00"
+      "consecutive_parse_empty": 1,
+      "last_error_at": "2026-12-26T01:31:47.229477+00:00",
+      "last_parse_empty_at": "2026-12-26T01:31:47.229477+00:00",
+      "last_error": "HTTP 403"
     },
     "hsr": {
-      "last_fetch_ok_at": "2026-12-24T23:46:50.990409+00:00",
+      "last_fetch_ok_at": "2026-12-26T01:31:47.229477+00:00",
       "consecutive_failures": 0,
-      "last_parse_ok_at": "2026-12-24T23:46:50.990409+00:00",
+      "last_parse_ok_at": "2026-12-26T01:31:47.229477+00:00",
       "consecutive_parse_empty": 0
     },
     "zzz": {
       "last_fetch_ok_at": "2026-12-24T23:46:50.990409+00:00",
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_parse_ok_at": "2026-12-24T23:46:50.990409+00:00",
-      "consecutive_parse_empty": 0,
-      "last_error_at": "2026-10-21T19:16:23.460291+00:00",
-      "last_parse_empty_at": "2026-10-21T19:16:23.460291+00:00"
+      "consecutive_parse_empty": 1,
+      "last_error_at": "2026-12-26T01:31:47.229477+00:00",
+      "last_parse_empty_at": "2026-12-26T01:31:47.229477+00:00",
+      "last_error": "HTTP 403"
     },
     "nte": {
-      "last_fetch_ok_at": "2026-12-24T23:46:50.990409+00:00",
+      "last_fetch_ok_at": "2026-12-26T01:31:47.229477+00:00",
       "consecutive_failures": 0,
-      "last_parse_ok_at": "2026-12-24T23:46:50.990409+00:00",
+      "last_parse_ok_at": "2026-12-26T01:31:47.229477+00:00",
       "consecutive_parse_empty": 0,
       "last_parse_empty_at": "2026-10-25T01:17:13.338452+00:00"
     },
     "endfield": {
-      "last_fetch_ok_at": "2026-12-24T23:46:50.990409+00:00",
+      "last_fetch_ok_at": "2026-12-26T01:31:47.229477+00:00",
       "consecutive_failures": 0,
       "last_parse_empty_at": "2026-12-23T21:46:37.517375+00:00",
       "consecutive_parse_empty": 0,
-      "last_parse_ok_at": "2026-12-24T23:46:50.990409+00:00",
+      "last_parse_ok_at": "2026-12-26T01:31:47.229477+00:00",
       "last_error_at": "2026-12-09T20:03:51.342207+00:00"
     }
   }
