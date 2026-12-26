@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-26 20:20:13",
+    "status": "Success",
+    "total_harvested": 119,
+    "final_selected": 7,
+    "breakdown": {
+      "YouTube 鳴潮総合 ＆ 急上昇トレンド動画 (Webハ": 2,
+      "YouTubeショート 伸び悩み＆神プレイ解説フォーラム": 2,
+      "YouTube競合 (別枠全件枠)": 3
+    },
+    "gemini_topic_status": "success",
+    "gemini_competitor_status": "success"
+  },
+  {
     "timestamp": "2026-12-26 17:03:30",
     "status": "Success",
     "total_harvested": 121,
@@ -609,16 +622,5 @@
     },
     "gemini_topic_status": "success",
     "gemini_competitor_status": "success"
-  },
-  {
-    "timestamp": "2026-12-20 02:02:40",
-    "status": "Success",
-    "total_harvested": 97,
-    "final_selected": 2,
-    "breakdown": {
-      "Yahoo!ニュース・リアルタイム トレンド検索 (鳴潮炎上": 2
-    },
-    "gemini_topic_status": "failed",
-    "gemini_competitor_status": "no_items"
   }
 ]
