@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-29 03:16:45",
+    "status": "Success",
+    "total_harvested": 139,
+    "final_selected": 0,
+    "breakdown": {},
+    "gemini_topic_status": "not_configured",
+    "gemini_competitor_status": "not_configured"
+  },
+  {
     "timestamp": "2026-12-29 00:02:24",
     "status": "Success",
     "total_harvested": 123,
@@ -594,18 +603,5 @@
     "breakdown": {},
     "gemini_topic_status": "not_configured",
     "gemini_competitor_status": "not_configured"
-  },
-  {
-    "timestamp": "2026-12-22 09:17:11",
-    "status": "Success",
-    "total_harvested": 117,
-    "final_selected": 5,
-    "breakdown": {
-      "Yahoo!ニュース・リアルタイム トレンド検索 (鳴潮炎上": 2,
-      "鳴潮 アップデート＆公式発表ヘッドライン (4Gamer＆フ": 1,
-      "YouTubeショート 伸び悩み＆神プレイ解説フォーラム": 2
-    },
-    "gemini_topic_status": "failed",
-    "gemini_competitor_status": "no_items"
   }
 ]
