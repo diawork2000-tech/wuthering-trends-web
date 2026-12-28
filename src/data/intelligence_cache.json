@@ -3,17 +3,31 @@
   "items": [
     {
       "id": "card-0",
-      "title": "【鳴潮】雨幕レースの攻略方法とポイント - GameWith",
-      "sourceType": "YouTubeショート 伸び悩み＆神プレイ解説フォーラム",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iTGNGYWxzU0ZZd1VIUVlEWHJ2UzhtaFc1RjBJM055MWZmSHhZRFRQQ1lQcWpDZld0NHFhcjJJeU9RYzlQellHbjlma3Jmemo5YldJ?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n【鳴潮】雨幕レースの攻略方法とポイント&nbsp;&nbsp;GameWith",
-      "reason": "「注目トレンド」に関連する情報として収集",
-      "score": 58,
+      "title": "前哨基地に存在する注目NPCの話題",
+      "sourceType": "YouTube 鳴潮総合 ＆ 急上昇トレンド動画 (Webハ",
+      "sourceUrl": "https://www.youtube.com/shorts/I4VyN2SG-Kc",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n素材では「前哨基地にとんでもないNPCがいる」という事実が提示されている。タグ情報として新キャラ、エイメス、ダーニャ、シグリカ、緋雪、景燃、カルテジア、心、アンナなどの名称が挙げられている。具体的なNPCの行動や詳細ステータス・会話内容は素材に記載されていないため、前哨基地における該当NPCの存在そのものと関連名称を取り上げる構成となる。",
+      "reason": "マップ探索やフィールド上のNPCに関する小ネタ・隠し要素はショート動画フォーマットと親和性が高く、手軽な情報共有としてユーザーの関心を集めやすいため。",
+      "score": 77,
       "viewCount": 0,
       "viewsPerHour": 0.0,
       "mentionCount": 1,
       "date": "2026-12-28",
-      "createdTime": "2026-12-28T14:02:43.180926+00:00"
+      "createdTime": "2026-12-28T17:22:44.282144+00:00"
+    },
+    {
+      "id": "card-1",
+      "title": "無妄者の入手方法と性能解説",
+      "sourceType": "鳴潮 最強攻略＆ティア掲示板 (GameWith等トレンド)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05c2wwVi1wQ0ZndzNqd2RId0wyZlVQN1Baa2NtQnNOb0l1M0RZUmVSVDZkMDN6RFFSaVBtY2sya19Db0JVNTdGRjlfQ3R0QnVEOUxR?oc=5",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nGameWithによる「無妄者」の入手方法と性能についての解説情報。素材内には具体的な性能数値や具体的なドロップ場所などの詳細は記されていないため、無妄者を獲得するための手順およびその性能面の把握を目的とした攻略情報である点を整理して解説する。",
+      "reason": "無妄者の入手手順や性能の確認は、ビルド構築や日々の周回においてプレイヤーからの需要が安定して高いテーマであるため。",
+      "score": 74,
+      "viewCount": 0,
+      "viewsPerHour": 0.0,
+      "mentionCount": 2,
+      "date": "2026-12-28",
+      "createdTime": "2026-12-28T17:22:44.282164+00:00"
     }
   ]
 }
