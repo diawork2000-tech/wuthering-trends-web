@@ -1,293 +1,374 @@
 {
-  "updated_at": "2026-12-30T06:03:40.398619+00:00",
+  "updated_at": "2026-12-31T04:52:15.899249+00:00",
   "events": [
     {
       "character": "Ver.4.0「夕映えの郷、消えぬ傷跡」",
       "event": "バージョンアップデート",
       "category": "version",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "新章「永遠に灯る残り火」、新地域「ネオユニオン（バッファロー山脈）」実装"
+      "notes": "年間大型新章「永遠に灯る残り火」開幕、新エリア「バッファロー山脈」実装"
     },
     {
       "character": "アンナ",
-      "event": "限定ピックアップ集音「新登場」",
+      "event": "新キャラクター限定集音（ガチャ）「前半」",
       "category": "character",
       "start_date": "2026-12-22",
       "end_date": "2027-01-14",
       "confirmed": true,
-      "notes": "Ver.4.0第一段階（前半）限定共鳴者（焦熱・増幅器）"
-    },
-    {
-      "character": "ナイトメア・デザイアー",
-      "event": "限定武器ピックアップ集音",
-      "category": "weapon",
-      "start_date": "2026-12-22",
-      "end_date": "2027-01-14",
-      "confirmed": true,
-      "notes": "Ver.4.0第一段階（前半）アンナモチーフ武器（星5増幅器）"
+      "notes": "Ver4.0前半ピックアップ（星5焦熱・増幅器）"
     },
     {
       "character": "エイメス",
-      "event": "限定ピックアップ集音「復刻」",
+      "event": "復刻集音（ガチャ）「前半」",
       "category": "character",
       "start_date": "2026-12-22",
       "end_date": "2027-01-14",
       "confirmed": true,
-      "notes": "Ver.4.0第一段階（前半）復刻共鳴者"
-    },
-    {
-      "character": "とこしえの明星",
-      "event": "限定武器ピックアップ集音「復刻」",
-      "category": "weapon",
-      "start_date": "2026-12-22",
-      "end_date": "2027-01-14",
-      "confirmed": true,
-      "notes": "Ver.4.0第一段階（前半）エイメスモチーフ武器"
+      "notes": "Ver4.0前半復刻ピックアップ"
     },
     {
       "character": "モーニエ",
-      "event": "限定ピックアップ集音「復刻」",
+      "event": "復刻集音（ガチャ）「前半」",
       "category": "character",
       "start_date": "2026-12-22",
       "end_date": "2027-01-14",
       "confirmed": true,
-      "notes": "Ver.4.0第一段階（前半）復刻共鳴者"
+      "notes": "Ver4.0前半復刻ピックアップ"
+    },
+    {
+      "character": "ナイトメア・デザイアー",
+      "event": "新武器限定集音（ガチャ）「前半」",
+      "category": "weapon",
+      "start_date": "2026-12-22",
+      "end_date": "2027-01-14",
+      "confirmed": true,
+      "notes": "アンナモチーフ武器（星5増幅器）"
+    },
+    {
+      "character": "とこしえの明星",
+      "event": "復刻武器集音（ガチャ）「前半」",
+      "category": "weapon",
+      "start_date": "2026-12-22",
+      "end_date": "2027-01-14",
+      "confirmed": true,
+      "notes": "エイメスモチーフ武器復刻"
     },
     {
       "character": "スターキャリブレーター",
-      "event": "限定武器ピックアップ集音「復刻」",
+      "event": "復刻武器集音（ガチャ）「前半」",
       "category": "weapon",
       "start_date": "2026-12-22",
       "end_date": "2027-01-14",
       "confirmed": true,
-      "notes": "Ver.4.0第一段階（前半）モーニエモチーフ武器"
-    },
-    {
-      "character": "ルシェル",
-      "event": "限定ピックアップ集音「新登場」",
-      "category": "character",
-      "start_date": "2027-01-14",
-      "end_date": "2027-02-02",
-      "confirmed": true,
-      "notes": "Ver.4.0第二段階（後半）限定共鳴者（回折・拳銃）"
-    },
-    {
-      "character": "ミァウ",
-      "event": "限定武器ピックアップ集音",
-      "category": "weapon",
-      "start_date": "2027-01-14",
-      "end_date": "2027-02-02",
-      "confirmed": true,
-      "notes": "Ver.4.0第二段階（後半）ルシェルモチーフ武器（星5拳銃）"
-    },
-    {
-      "character": "清宵",
-      "event": "限定ピックアップ集音「復刻」",
-      "category": "character",
-      "start_date": "2027-01-14",
-      "end_date": "2027-02-02",
-      "confirmed": true,
-      "notes": "Ver.4.0第二段階（後半）復刻共鳴者"
-    },
-    {
-      "character": "雲琅",
-      "event": "限定武器ピックアップ集音「復刻」",
-      "category": "weapon",
-      "start_date": "2027-01-14",
-      "end_date": "2027-02-02",
-      "confirmed": true,
-      "notes": "Ver.4.0第二段階（後半）清宵モチーフ武器"
-    },
-    {
-      "character": "ダーニャ",
-      "event": "限定ピックアップ集音「復刻」",
-      "category": "character",
-      "start_date": "2027-01-14",
-      "end_date": "2027-02-02",
-      "confirmed": true,
-      "notes": "Ver.4.0第二段階（後半）復刻共鳴者"
-    },
-    {
-      "character": "偽物の矮星",
-      "event": "限定武器ピックアップ集音「復刻」",
-      "category": "weapon",
-      "start_date": "2027-01-14",
-      "end_date": "2027-02-02",
-      "confirmed": true,
-      "notes": "Ver.4.0第二段階（後半）ダーニャモチーフ武器"
+      "notes": "モーニエモチーフ武器復刻"
     },
     {
       "character": "ルーシー",
-      "event": "コラボ限定ピックアップ集音「復刻」",
+      "event": "コラボ限定復刻集音（ガチャ）",
       "category": "character",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "Ver.4.0期間中通して開催（サイバーパンク：エッジランナーズコラボ）"
+      "notes": "『サイバーパンク：エッジランナーズ』コラボ復刻（Ver4.0通して開催）"
     },
     {
       "character": "レベッカ",
-      "event": "コラボ限定ピックアップ集音「復刻」",
+      "event": "コラボ限定復刻集音（ガチャ）",
       "category": "character",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "Ver.4.0期間中通して開催（サイバーパンク：エッジランナーズコラボ）"
+      "notes": "『サイバーパンク：エッジランナーズ』コラボ復刻（Ver4.0通して開催）"
     },
     {
       "character": "スペクトラル・トリガー",
-      "event": "コラボ限定武器ピックアップ集音「復刻」",
+      "event": "コラボ武器復刻集音（ガチャ）",
       "category": "weapon",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "ルーシーモチーフ武器、Ver.4.0期間中通して開催"
+      "notes": "ルーシーモチーフ武器復刻（Ver4.0通して開催）"
     },
     {
       "character": "スカル・ポッパー",
-      "event": "コラボ限定武器ピックアップ集音「復刻」",
+      "event": "コラボ武器復刻集音（ガチャ）",
       "category": "weapon",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "レベッカモチーフ武器、Ver.4.0期間中通して開催"
+      "notes": "レベッカモチーフ武器復刻（Ver4.0通して開催）"
     },
     {
-      "character": "潮汐任務第五章第一幕「朽骨のレクイエム」",
+      "character": "ルシェル",
+      "event": "新キャラクター限定集音（ガチャ）「後半」",
+      "category": "character",
+      "start_date": "2027-01-14",
+      "end_date": "2027-02-01",
+      "confirmed": true,
+      "notes": "Ver4.0後半ピックアップ（星5回折・拳銃）"
+    },
+    {
+      "character": "清宵",
+      "event": "復刻集音（ガチャ）「後半」",
+      "category": "character",
+      "start_date": "2027-01-14",
+      "end_date": "2027-02-01",
+      "confirmed": true,
+      "notes": "Ver4.0後半復刻ピックアップ"
+    },
+    {
+      "character": "ダーニャ",
+      "event": "復刻集音（ガチャ）「後半」",
+      "category": "character",
+      "start_date": "2027-01-14",
+      "end_date": "2027-02-01",
+      "confirmed": true,
+      "notes": "Ver4.0後半復刻ピックアップ"
+    },
+    {
+      "character": "ミァウ",
+      "event": "新武器限定集音（ガチャ）「後半」",
+      "category": "weapon",
+      "start_date": "2027-01-14",
+      "end_date": "2027-02-01",
+      "confirmed": true,
+      "notes": "ルシェルモチーフ武器（星5拳銃）"
+    },
+    {
+      "character": "雲琅",
+      "event": "復刻武器集音（ガチャ）「後半」",
+      "category": "weapon",
+      "start_date": "2027-01-14",
+      "end_date": "2027-02-01",
+      "confirmed": true,
+      "notes": "清宵モチーフ武器復刻"
+    },
+    {
+      "character": "偽物の矮星",
+      "event": "復刻武器集音（ガチャ）「後半」",
+      "category": "weapon",
+      "start_date": "2027-01-14",
+      "end_date": "2027-02-01",
+      "confirmed": true,
+      "notes": "ダーニャモチーフ武器復刻"
+    },
+    {
+      "character": "潮汐任務第5章序幕「砂塵の彼方に響く喧騒」",
+      "event": "メインストーリー開幕",
+      "category": "story",
+      "start_date": "2026-12-22",
+      "end_date": null,
+      "confirmed": true,
+      "notes": "Ver4.0実装ストーリー"
+    },
+    {
+      "character": "潮汐任務第5章第1幕「朽骨のレクイエム」",
       "event": "メインストーリー実装",
       "category": "story",
       "start_date": "2026-12-22",
       "end_date": null,
       "confirmed": true,
-      "notes": "Ver.4.0実装メインストーリー（ネオユニオン・バッファロー山脈）"
+      "notes": "Ver4.0実装ストーリー"
     },
     {
       "character": "奇譚任務「荒野に散る砂塵」",
-      "event": "カカロ過去ストーリー任務追加",
+      "event": "ストーリー任務追加",
       "category": "story",
       "start_date": "2027-01-14",
       "end_date": null,
       "confirmed": true,
-      "notes": "Ver.4.0第二段階より実装、クリア報酬で星4長刃「オールド・ファング」入手"
+      "notes": "カカロの過去を描く任務（Ver4.0後半実装）"
     },
     {
-      "character": "危地任務（凪いだ海は、心のよう／雨季がやってくる前に／廃墟に埋もれた喧噪）",
-      "event": "サブストーリー任務追加",
+      "character": "危地任務「凪いだ海は 心のよう」",
+      "event": "クエスト実装",
       "category": "story",
       "start_date": "2026-12-22",
       "end_date": null,
       "confirmed": true,
-      "notes": "Ver.4.0より実装されたネオユニオン関連の大型クエスト"
+      "notes": "Ver4.0追加任務"
+    },
+    {
+      "character": "危地任務「雨季がやってくる前に」",
+      "event": "クエスト実装",
+      "category": "story",
+      "start_date": "2026-12-22",
+      "end_date": null,
+      "confirmed": true,
+      "notes": "Ver4.0追加任務"
+    },
+    {
+      "character": "危地任務「廃墟に埋もれた喧噪」",
+      "event": "クエスト実装",
+      "category": "story",
+      "start_date": "2026-12-22",
+      "end_date": null,
+      "confirmed": true,
+      "notes": "Ver4.0追加任務"
     },
     {
       "character": "見届けよう、ネオユニオンの明日",
-      "event": "限定ガチャ10連分配布イベント",
+      "event": "ログインボーナスイベント",
       "category": "event",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "Ver.4.0ログインで限定ガチャ10連分の石と結晶波長溶剤を配布"
+      "notes": "限定ガチャ10連分配布"
     },
     {
       "character": "スイートドリーム・チューニング",
-      "event": "コラボ累計集音イベント",
+      "event": "コラボイベント開催",
       "category": "event",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "サイバーパンクコラボ集音回数に応じて波模様やキャラ周波帯を入手可能"
+      "notes": "コラボ集音累計回数報酬イベント（Ver4.0終了まで）"
     },
     {
       "character": "キューブデュエル：フェイト・ギャンビット",
       "event": "期間限定イベント開催",
       "category": "event",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "Ver.4.0ダイス対戦ミニゲームイベント"
+      "notes": "ネオユニオンでの対戦イベント"
     },
     {
       "character": "メカスーツ・リープ",
       "event": "期間限定イベント開催",
       "category": "event",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "Ver.4.0メカスーツ戦闘データ収集イベント"
+      "notes": "メカスーツ戦闘データ収集イベント"
     },
     {
       "character": "戦域の激突",
-      "event": "期間限定戦闘イベント開催",
+      "event": "期間限定イベント開催",
       "category": "event",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "Ver.4.0指定共鳴者とメカスーツによる全7ステージの戦闘イベント"
+      "notes": "Ver4.0内開催予定の戦闘イベント"
     },
     {
       "character": "昔日の面影を辿って",
-      "event": "期間限定写真撮影イベント開催",
+      "event": "期間限定イベント開催",
       "category": "event",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "ルシラーの写真をもとに撮影場所を特定するイベント"
+      "notes": "写真撮影イベント"
+    },
+    {
+      "character": "荒野のプレゼント",
+      "event": "ログインイベント開催",
+      "category": "event",
+      "start_date": "2026-12-22",
+      "end_date": "2027-02-01",
+      "confirmed": true,
+      "notes": "Ver4.0ログインイベント"
+    },
+    {
+      "character": "殻に宿る夢",
+      "event": "ログインイベント開催",
+      "category": "event",
+      "start_date": "2026-12-22",
+      "end_date": "2027-02-01",
+      "confirmed": true,
+      "notes": "Ver4.0ログインイベント"
+    },
+    {
+      "character": "ネオユニオン・幕開けの誘い",
+      "event": "任務クリアイベント開催",
+      "category": "event",
+      "start_date": "2026-12-22",
+      "end_date": "2027-02-01",
+      "confirmed": true,
+      "notes": "潮汐任務クリアイベント"
     },
     {
       "character": "バッファローのゴールドラッシュ",
       "event": "探索任務イベント開催",
       "category": "event",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "Ver.4.0新マップ探索イベント"
+      "notes": "Ver4.0探索任務イベント"
     },
     {
-      "character": "新しき邦、古き足跡",
+      "character": "新しき邦 古き足跡",
       "event": "撮影収集イベント開催",
       "category": "event",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "Ver.4.0撮影イベント"
+      "notes": "Ver4.0撮影イベント"
     },
     {
-      "character": "ネオユニオン・幕開けの誘い",
-      "event": "潮汐任務クリアイベント開催",
+      "character": "潮騒探検・バッファロー山脈",
+      "event": "物流イベント開催",
       "category": "event",
       "start_date": "2026-12-22",
-      "end_date": "2027-02-02",
+      "end_date": "2027-02-01",
       "confirmed": true,
-      "notes": "Ver.4.0ストーリー進行連動イベント"
+      "notes": "ブブ物流イベント"
+    },
+    {
+      "character": "鳴潮×ローソン コラボ",
+      "event": "コラボキャンペーン開催",
+      "category": "event",
+      "start_date": "2026-12-22",
+      "end_date": null,
+      "confirmed": true,
+      "notes": "日本国内ローソンコラボ"
+    },
+    {
+      "character": "鳴潮×ピザハット コラボ",
+      "event": "コラボキャンペーン開催",
+      "category": "event",
+      "start_date": "2026-12-01",
+      "end_date": "2027-01-31",
+      "confirmed": true,
+      "notes": "来年1月まで開催予定のコラボ"
+    },
+    {
+      "character": "誕生日システム一新",
+      "event": "システムリニューアル",
+      "category": "event",
+      "start_date": "2027-01-01",
+      "end_date": null,
+      "confirmed": true,
+      "notes": "新しい誕生日画面・プレゼント等の実装"
     },
     {
       "character": "Ver.4.1",
-      "event": "次期バージョンアップデート予定",
+      "event": "バージョンアップデート予想",
       "category": "version",
       "start_date": "2027-02-02",
       "end_date": null,
       "confirmed": false,
-      "notes": "Ver.4.0の期間予想に基づく次期バージョン実装予想日"
+      "notes": "イベントスケジュールからの開始日予想"
     },
     {
       "character": "アメシスト",
-      "event": "新キャラクター実装・集音予定",
+      "event": "新キャラクター実装・集音（ガチャ）予想",
       "category": "character",
       "start_date": "2027-02-02",
       "end_date": null,
       "confirmed": false,
-      "notes": "Ver.4.1前半実装予想キャラクター（公式発表済み・時期予想）"
+      "notes": "Ver4.1前半実装予想（公式新キャラ発表済み）"
     },
     {
       "character": "ケアン",
-      "event": "新キャラクター実装・集音予定",
+      "event": "新キャラクター実装・集音（ガチャ）予想",
       "category": "character",
       "start_date": null,
       "end_date": null,
       "confirmed": false,
-      "notes": "Ver.4.1後半実装予想キャラクター"
+      "notes": "Ver4.1後半実装予想"
     }
   ]
 }
