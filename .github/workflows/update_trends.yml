@@ -144,6 +144,8 @@ jobs:
           # 広告IDと動画の対応表。持ち帰らないと毎回すべてのプレビューを
           # 取り直すことになり、Google側にも無駄な負荷をかける。
           git add scraper/ad_creative_cache.json
+          # 週間人気を最後に取った時刻。持ち帰らないと毎回「記録なし」で取り直し、間引きが効かない
+          git add scraper/popular_weekly_state.json 2>/dev/null || true
           git commit -m "[Auto-Log] Update trend collector logs [skip ci]" || echo "No log changes to commit"
           git pull --rebase origin main || true
           git push origin main

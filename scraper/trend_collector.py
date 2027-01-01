@@ -917,6 +917,34 @@ def send_to_discord(msg, filepath=None):
     except Exception as e:
         print(f"Discord notification error: {str(e)}")
 
+POPULAR_STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "popular_weekly_state.json")
+
+
+def popular_weekly_due(now, state_path=POPULAR_STATE_FILE, interval_hours=6):
+    """週間人気を今回取るかを決める。戻り値は (取るか, 前回からの時間 or None)。
+
+    週間人気は7日分の再生数順なので、毎時取っても中身はほぼ同じ。検索（search.list）の枠を
+    台本作成側へ回すため、6時間おきに間引く（2027-01-01 オーナー了承、マスター経由）。
+    時刻（0・6・12・18時）で決めると、起動の遅れや抜けでその回が丸ごと飛ぶので、前回取った時刻からの経過で決める。
+    毎時 :01 の起動は数十秒ずれるため、30分の余裕を見る（6時間ちょうどに少し足りず7時間おきになるのを防ぐ）。
+    記録が無い・読めない・未来の時刻のときは取る（取りすぎる側に倒す）。
+    """
+    try:
+        with open(state_path, "r", encoding="utf-8") as f:
+            last = datetime.fromisoformat(json.load(f)["last_fetched_at"])
+        hours = (now - last).total_seconds() / 3600
+    except Exception:
+        return True, None
+    if hours < 0:
+        return True, hours
+    return hours >= interval_hours - 0.5, hours
+
+
+def record_popular_weekly_fetch(now, state_path=POPULAR_STATE_FILE):
+    with open(state_path, "w", encoding="utf-8") as f:
+        json.dump({"last_fetched_at": now.isoformat()}, f, ensure_ascii=False, indent=2)
+
+
 def get_flat_video_list(data_dict):
     """辞書から動画の平坦なリストを作成する"""
     flat_list = []
@@ -1058,8 +1086,19 @@ def main():
         latest_data = get_youtube_trends(config, mode="latest")
         
         print("\n[2] Fetching POPULAR YouTube trends from past 7 days (85% Shorts, 15% Normal)...")
-        logger.log("🔥 [ステップ2] 「週間人気ランキング (直近7日間)」の回収処理をスタート...")
-        popular_data = get_youtube_trends(config, mode="popular_weekly")
+        popular_interval = float(config.get("youtube", {}).get("popular_weekly_interval_hours", 6) or 6)
+        now = datetime.now(timezone.utc)
+        popular_due, popular_hours = popular_weekly_due(now, interval_hours=popular_interval)
+        if popular_due:
+            logger.log("🔥 [ステップ2] 「週間人気ランキング (直近7日間)」の回収処理をスタート...")
+            popular_data = get_youtube_trends(config, mode="popular_weekly")
+            # 鍵が使えず取れなかった回は記録しない（次の回で取り直す）
+            if "error" not in popular_data:
+                record_popular_weekly_fetch(now)
+        else:
+            # 壊れて取れなかったのと見分けられるよう、間引いた回だとはっきり書く
+            logger.log(f"⏭️ [ステップ2] 週間人気は今回は取らない回（前回から {popular_hours:.1f} 時間。{popular_interval:g} 時間おき）")
+            popular_data = {}
 
         print("\n[2.5] Fetching ads actually served for Wuthering Waves...")
         logger.log("📣 [ステップ2.5] 「出稿中の広告クリエイティブ」の回収処理をスタート...")
