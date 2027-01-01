@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2027-01-02 04:48:02",
+    "status": "Success",
+    "total_harvested": 111,
+    "final_selected": 13,
+    "breakdown": {
+      "鳴潮 アップデート＆公式発表ヘッドライン (4Gamer＆フ": 1,
+      "YouTube競合 (別枠全件枠)": 12
+    },
+    "gemini_topic_status": "success",
+    "gemini_competitor_status": "success"
+  },
+  {
     "timestamp": "2027-01-02 01:32:16",
     "status": "Success",
     "total_harvested": 125,
@@ -571,14 +583,5 @@
     },
     "gemini_topic_status": "success",
     "gemini_competitor_status": "no_items"
-  },
-  {
-    "timestamp": "2026-12-26 10:33:26",
-    "status": "Success",
-    "total_harvested": 135,
-    "final_selected": 0,
-    "breakdown": {},
-    "gemini_topic_status": "not_configured",
-    "gemini_competitor_status": "not_configured"
   }
 ]
