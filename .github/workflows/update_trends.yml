@@ -133,7 +133,7 @@ jobs:
           NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
         run: |
           cd scraper
-          python purge_excluded.py --apply
+          python purge_excluded.py --apply --daily
         continue-on-error: true # 掃除処理の失敗で本体の収集成功を無駄にしないため
 
       - name: Commit and Push Execution Logs back to repository
@@ -146,6 +146,8 @@ jobs:
           git add scraper/ad_creative_cache.json
           # 週間人気を最後に取った時刻。持ち帰らないと毎回「記録なし」で取り直し、間引きが効かない
           git add scraper/popular_weekly_state.json 2>/dev/null || true
+          # 除外ワードの後片づけを最後に済ませた時刻と、そのときの除外ワード（1日1回に間引くため）
+          git add scraper/purge_excluded_state.json 2>/dev/null || true
           git commit -m "[Auto-Log] Update trend collector logs [skip ci]" || echo "No log changes to commit"
           git pull --rebase origin main || true
           git push origin main

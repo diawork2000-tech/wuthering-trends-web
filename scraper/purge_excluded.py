@@ -22,7 +22,7 @@ import requests
 from dotenv import load_dotenv
 
 from trend_collector import should_exclude
-from notion_utils import notion_request
+from notion_utils import notion_request, query_database_all
 
 if sys.stdout and hasattr(sys.stdout, "reconfigure"):
     try:
@@ -50,29 +50,49 @@ def load_exclude_words():
 
 
 def fetch_all_pages():
-    """データベース内の全ページを取得する（100件ずつページング）。"""
-    pages = []
-    cursor = None
-    while True:
-        payload = {"page_size": 100}
-        if cursor:
-            payload["start_cursor"] = cursor
+    """データベース内の全ページを取得する。
 
-        res = requests.post(
-            f"https://api.notion.com/v1/databases/{NOTION_DATABASE_ID}/query",
-            headers=HEADERS,
-            json=payload,
-            timeout=15,
-        )
-        if res.status_code != 200:
-            raise RuntimeError(f"Notion query failed: {res.status_code} {res.text}")
+    1万件の上限を越えてたどり、429（呼び出しが多すぎる）は待って再試行する共通の関数を使う。
+    以前は自前で読んでいて、1万件で黙って止まり（動画DBは1万5千件超）、429 でも落ちていた
+    （2027-01 時点で毎時の巡回の9割で落ちていた）。全部読めなかったら None を返す。
+    """
+    pages, complete = query_database_all(HEADERS, NOTION_DATABASE_ID)
+    return pages if complete else None
 
-        data = res.json()
-        pages.extend(data.get("results", []))
-        if not data.get("has_more"):
-            break
-        cursor = data.get("next_cursor")
-    return pages
+
+STATE_PATH = os.path.join(BASE_DIR, "purge_excluded_state.json")
+
+
+def words_key(words):
+    return json.dumps(sorted(words), ensure_ascii=False)
+
+
+def purge_due(now, words, state_path=STATE_PATH, interval_hours=20):
+    """今回、全件を読んで後片づけするかを決める。戻り値は (するか, 理由)。
+
+    新しく入る動画は収集の時点で除外ワードを当てているので、後片づけが要るのは
+    主に「除外ワードを足したとき」。毎時 1万5千行を読み直すと Notion に断られ、
+    ほかのセッションの読み取りも巻き込むので、ふだんは1日1回にする。
+    除外ワードが前回と違えば、時間に関係なくすぐ走らせる。記録が読めなければ走らせる。
+    """
+    try:
+        with open(state_path, "r", encoding="utf-8") as f:
+            state = json.load(f)
+        last = datetime.fromisoformat(state["last_success_at"])
+        same_words = state.get("words") == words_key(words)
+    except Exception:
+        return True, "記録なし"
+    if not same_words:
+        return True, "除外ワードが変わった"
+    hours = (now - last).total_seconds() / 3600
+    if hours < 0 or hours >= interval_hours:
+        return True, f"前回から {hours:.1f} 時間"
+    return False, f"前回から {hours:.1f} 時間（{interval_hours} 時間おき）"
+
+
+def record_purge(now, words, state_path=STATE_PATH):
+    with open(state_path, "w", encoding="utf-8") as f:
+        json.dump({"last_success_at": now.isoformat(), "words": words_key(words)}, f, ensure_ascii=False, indent=2)
 
 
 # 人が判断を下した行。除外ワードに引っかかっても自動でアーカイブしない。
@@ -120,6 +140,11 @@ def main():
         default=200,
         help="1回でアーカイブする上限件数（既定200）。想定外の大量削除を防ぐため",
     )
+    parser.add_argument(
+        "--daily",
+        action="store_true",
+        help="前回の成功から20時間たっていない回は何もしない（除外ワードが変わったときは走る）。毎時の巡回用",
+    )
     args = parser.parse_args()
 
     if not NOTION_API_KEY or not NOTION_DATABASE_ID:
@@ -129,8 +154,19 @@ def main():
     exclude_words = load_exclude_words()
     print(f"除外ワード: {exclude_words}\n")
 
+    now = datetime.now(timezone.utc)
+    if args.daily:
+        due, reason = purge_due(now, exclude_words)
+        if not due:
+            print(f"今回は後片づけをしない回です（{reason}）。")
+            return 0
+        print(f"後片づけをします（{reason}）。")
+
     print("Notion データベースを走査中...")
     pages = fetch_all_pages()
+    if pages is None:
+        print("[中止] Notion の全件を読み切れませんでした。次の巡回でやり直します。")
+        return 1
     print(f"  登録件数: {len(pages)} 件\n")
 
     hits = []
@@ -153,6 +189,8 @@ def main():
 
     if not hits:
         print("除外対象に該当する動画はありませんでした。")
+        if args.apply:
+            record_purge(now, exclude_words)
         return 0
 
     print(f"=== 除外対象に該当: {len(hits)} 件 ===")
@@ -170,7 +208,7 @@ def main():
     if len(hits) > args.limit:
         print(f"\n[中止] 対象が {len(hits)} 件あり、上限 {args.limit} 件を超えています。")
         print("       内容を確認したうえで --limit を明示的に指定してください。")
-        return 1
+        return 1  # 記録しない。毎回この中止がログに出て、気づけるように
 
     print(f"\nアーカイブを実行します...")
     audit_path = os.path.join(BASE_DIR, "purge_audit.log")
@@ -196,6 +234,8 @@ def main():
                 audit.write(f"{stamp}\tFAILED({res.status_code})\t{page_id}\t{category}\t{title}\t{url}\n")
             time.sleep(0.25)  # Notion のレート制限（3req/sec）回避
 
+    if ok == len(hits):
+        record_purge(now, exclude_words)
     print(f"\n完了: {ok} / {len(hits)} 件をアーカイブしました（30日間は復元可能）。")
     print(f"      記録: {audit_path}")
     return 0
