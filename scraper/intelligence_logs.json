@@ -1,5 +1,17 @@
 [
   {
+    "timestamp": "2027-01-02 21:02:47",
+    "status": "Success",
+    "total_harvested": 116,
+    "final_selected": 8,
+    "breakdown": {
+      "YouTube 鳴潮総合 ＆ 急上昇トレンド動画 (Webハ": 3,
+      "YouTube競合 (別枠全件枠)": 5
+    },
+    "gemini_topic_status": "success",
+    "gemini_competitor_status": "success"
+  },
+  {
     "timestamp": "2027-01-02 17:46:28",
     "status": "Success",
     "total_harvested": 121,
@@ -565,15 +577,6 @@
     "timestamp": "2026-12-27 06:02:40",
     "status": "Success",
     "total_harvested": 80,
-    "final_selected": 0,
-    "breakdown": {},
-    "gemini_topic_status": "not_configured",
-    "gemini_competitor_status": "not_configured"
-  },
-  {
-    "timestamp": "2026-12-27 02:46:53",
-    "status": "Success",
-    "total_harvested": 138,
     "final_selected": 0,
     "breakdown": {},
     "gemini_topic_status": "not_configured",
