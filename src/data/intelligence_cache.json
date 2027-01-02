@@ -3,17 +3,31 @@
   "items": [
     {
       "id": "card-0",
-      "title": "鳴潮がSteam年間トップセラーで25位から50位に入り、前年から1区分上がった - DAMONGE",
-      "sourceType": "鳴潮 アップデート＆公式発表ヘッドライン (4Gamer＆フ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55aXlVZXRIaWs0eHNtZGQyYW54M2hLSTNEMGR3aFcyX0xxbjBoRE9jQTY0cFp0aC1jNmJKSDA1YTNmdXljcmdoWjVsVjY2TWtnMkVGZVU1eE5IV0diUFJqaDM3NTMtWC1aXzBJ?oc=5",
-      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n鳴潮がSteam年間トップセラーで25位から50位に入り、前年から1区分上がった&nbsp;&nbsp;DAMONGE",
-      "reason": "競合が扱っている注目ワード「on」を含む",
-      "score": 78,
+      "title": "【鳴潮】やっぱりサトリスはルシェルの父親だった件【Wuthering Waves】#鳴潮",
+      "sourceType": "YouTube 鳴潮総合 ＆ 急上昇トレンド動画 (Webハ",
+      "sourceUrl": "https://www.youtube.com/shorts/EqX2Onj0yyU",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\nまじか\n#新キャラ#鳴潮 #wutheringwaves #エイメス#wuwa#ダーニャ#シグリカ#緋雪#景燃#カルテジア#心#アンナ",
+      "reason": "まもなく実装・開催の「ルシェル」に関連 ／ 約0時間前に出たばかりの新しい情報 ／ 競合が扱っている注目ワード「父親」を含む",
+      "score": 89,
       "viewCount": 0,
       "viewsPerHour": 0.0,
       "mentionCount": 1,
       "date": "2027-01-02",
-      "createdTime": "2027-01-02T11:16:37.282190+00:00"
+      "createdTime": "2027-01-02T17:46:27.485013+00:00"
+    },
+    {
+      "id": "card-1",
+      "title": "【競合バズ実績】【鳴潮】やっぱりサトリスはルシェルの父親だった件【Wuthering Waves】#鳴潮",
+      "sourceType": "YouTube競合 (別枠全件枠)",
+      "sourceUrl": "https://www.youtube.com/watch?v=EqX2Onj0yyU",
+      "scriptOutline": "【動画・記事の完全論説・網羅的詳細】：\n【動画の概要と発信内容詳細】\nまじか #新キャラ#鳴潮 #wutheringwaves #エイメス#wuwa#ダーニャ#シグリカ#緋雪#景燃#カルテジア#心#アンナ\n\n（📊 バズ実績: ぷにお-game にて現在 2,480 再生 / 高評価 58 / 約 3,253 再生毎時）",
+      "reason": "競合チャンネルで約 3,253 再生/時 のペースで伸びている実績データに基づく抽出",
+      "score": 92,
+      "viewCount": 2480,
+      "viewsPerHour": 3252.7,
+      "mentionCount": 1,
+      "date": "2027-01-02",
+      "createdTime": "2027-01-02T17:46:27.485050+00:00"
     }
   ]
 }
